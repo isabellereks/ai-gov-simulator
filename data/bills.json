@@ -1,0 +1,1909 @@
+{
+ "asOf": "2026-12-09",
+ "bills": [
+  {
+   "id": "us-ndaa-fy27-chip-export-package",
+   "title": "AI chip export provisions in the FY2027 NDAA (AI OVERWATCH Act, Chip Security Act, MATCH Act, anti-distillation)",
+   "shortName": "NDAA chip curbs",
+   "jurisdiction": "US",
+   "chamber": [
+    "House",
+    "Senate"
+   ],
+   "billNumber": "H.R. 11244 (Title CIII); folds in H.R. 6875 AI OVERWATCH Act and the Chip Security Act",
+   "sponsors": [
+    {
+     "name": "Brian Mast",
+     "party": "R",
+     "state": "FL"
+    },
+    {
+     "name": "Jim Banks",
+     "party": "R",
+     "state": "IN"
+    },
+    {
+     "name": "Elizabeth Warren",
+     "party": "D",
+     "state": "MA"
+    },
+    {
+     "name": "Michael Baumgartner",
+     "party": "R",
+     "state": "WA"
+    }
+   ],
+   "cosponsorCount": null,
+   "status": "In the final defense bill text released Dec 8; not yet voted on",
+   "lastAction": {
+    "date": "2026-12-08",
+    "text": "House Armed Services Chair Rogers released FY2027 NDAA text (H.R. 11244) with chip export, chip tracking and anti-distillation sections; House Rules meeting set for Dec 9"
+   },
+   "nextStep": "House Rules Committee meeting Dec 9, then House and Senate floor votes; Senate wants to bundle NDAA with year-end funding. NDAA authorization expires Dec 31.",
+   "plainSummary": "Puts strict limits on selling the most advanced American AI chips to China into must-pass defense law, and gives Congress advance notice before licenses are approved. It also requires exported chips to carry a way to check they have not been smuggled.",
+   "provisions": [
+    "License required to export advanced AI chips to companies in China and other countries of concern; no general licenses",
+    "Commerce must notify Congress 15 days before approving a license (original AI OVERWATCH bill: 30-day review with power to block)",
+    "Shipments to China and Macau capped at 50% of US end-use shipments",
+    "License needed to rent cloud access to advanced chips above a compute threshold (codifies BIS remote-access rule)",
+    "Chip Security Act: within one year, exported chips must carry a way to verify location (audits, attestations, ping checks); no kill switch or hardware change required",
+    "Anti-distillation: targets model extraction attacks on closed US models",
+    "Export-control civil penalties rise from $300,000 to $1.2 million",
+    "MATCH Act: limits on chipmaking tools sold to China, with ally alignment"
+   ],
+   "issues": [
+    {
+     "issue": "china",
+     "direction": "supports"
+    }
+   ],
+   "voteRecord": [
+    {
+     "body": "House Foreign Affairs Committee",
+     "date": "2026-01-21",
+     "result": "AI OVERWATCH Act (H.R. 6875) advanced; tally not published",
+     "sourceUrl": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-hfac-advances-ai-overwatch-act"
+    },
+    {
+     "body": "House Foreign Affairs Committee",
+     "date": "2026-03-26",
+     "result": "Chip Security Act passed committee on a bipartisan basis; tally not published",
+     "sourceUrl": "https://chinaselectcommittee.house.gov/media/press-releases/house-committee-passes-chip-security-act"
+    },
+    {
+     "body": "House floor (H.R. 8800, original FY27 NDAA without chip provisions)",
+     "date": "2026-07-22",
+     "result": "Passed 216-212",
+     "sourceUrl": "https://www.everycrsreport.com/files/2026-09-01_IN12704_5febe81defbc4a83dad47a95acd74ace07d6be21.html"
+    },
+    {
+     "body": "Senate (S. 4784, cloture on motion to proceed)",
+     "date": "2026-07-14",
+     "result": "Cloture failed 50-46",
+     "sourceUrl": "https://www.everycrsreport.com/files/2026-09-01_IN12704_5febe81defbc4a83dad47a95acd74ace07d6be21.html"
+    }
+   ],
+   "whoSupports": [
+    {
+     "name": "Rep. Brian Mast (R-FL), House Foreign Affairs chair",
+     "kind": "legislator",
+     "sourceUrl": "https://www.washingtonsun.com/congress/senate-export-controls-ai-chips-bill-trump-huang-nvidia"
+    },
+    {
+     "name": "Sen. Jim Banks (R-IN)",
+     "kind": "legislator",
+     "sourceUrl": "https://www.washingtonsun.com/congress/senate-export-controls-ai-chips-bill-trump-huang-nvidia"
+    },
+    {
+     "name": "Sen. Elizabeth Warren (D-MA)",
+     "kind": "legislator",
+     "sourceUrl": "https://www.washingtonsun.com/congress/senate-export-controls-ai-chips-bill-trump-huang-nvidia"
+    },
+    {
+     "name": "Rep. John Moolenaar (R-MI), China Select Committee chair",
+     "kind": "legislator",
+     "sourceUrl": "https://www.washingtonsun.com/congress/senate-export-controls-ai-chips-bill-trump-huang-nvidia"
+    },
+    {
+     "name": "Rep. Ro Khanna (D-CA)",
+     "kind": "legislator",
+     "sourceUrl": "https://www.washingtonsun.com/congress/senate-export-controls-ai-chips-bill-trump-huang-nvidia"
+    },
+    {
+     "name": "Sen. Tim Scott (R-SC), Banking chair, signed off Dec 3",
+     "kind": "legislator",
+     "sourceUrl": "https://trustthebench.com/news/congress-china-ai-chip-curbs-ndaa"
+    },
+    {
+     "name": "Sen. Josh Hawley (R-MO): ban all AI chips to China",
+     "kind": "legislator",
+     "sourceUrl": "https://x.com/HawleyMO/status/2128921471338594542"
+    },
+    {
+     "name": "Sen. John Curtis (R-UT)",
+     "kind": "legislator",
+     "sourceUrl": "https://www.curtis.senate.gov/newsroom/press-releases/curtis-ai-and-the-experts-who-prosper-from-prophecy/"
+    },
+    {
+     "name": "Jensen Huang (Nvidia), per lawmakers reading his closed-door testimony",
+     "kind": "industry",
+     "sourceUrl": "https://www.washingtonsun.com/congress/senate-export-controls-ai-chips-bill-trump-huang-nvidia"
+    }
+   ],
+   "whoOpposes": [
+    {
+     "name": "Rep. Darrell Issa (R-CA): prefers BIS enforcing existing law",
+     "kind": "legislator",
+     "sourceUrl": "https://www.washingtonsun.com/congress/senate-export-controls-ai-chips-bill-trump-huang-nvidia"
+    },
+    {
+     "name": "Rep. Hank Johnson (D-GA) and some House Democrats: may vote no on NDAA, partly over chip language",
+     "kind": "legislator",
+     "sourceUrl": "https://www.washingtonsun.com/congress/senate-export-controls-ai-chips-bill-trump-huang-nvidia"
+    },
+    {
+     "name": "Nvidia and AMD sought changes to Overwatch and tracking provisions",
+     "kind": "industry",
+     "sourceUrl": "https://trustthebench.com/news/congress-china-ai-chip-curbs-ndaa"
+    },
+    {
+     "name": "White House: has not publicly backed the NDAA export controls",
+     "kind": "administration",
+     "sourceUrl": "https://www.washingtonsun.com/congress/senate-export-controls-ai-chips-bill-trump-huang-nvidia"
+    }
+   ],
+   "superPacAngle": "No AI super PAC spending tied directly to the chip fight found. Money angle: a Dec 7 post claimed 19 of 23 senators who questioned Huang got Anthropic-related money; the repo FEC check found 14 of 23 had any itemized Anthropic employee or PAC money (12 from employees, $435,300 total; AnthroPAC $26,500). Banks got $7,000 from Anthropic employees and $2,500 from AnthroPAC.",
+   "superPacSources": [
+    "https://x.com/dgt10011/status/2130059055767212321",
+    "file://~/projects/track-policy/data/money/hearing-2026-12-03.json"
+   ],
+   "passOddsNotes": "The NDAA has passed every year for more than six decades (Trust the Bench), and Seoul Economic Daily called passage nearly certain (via CASRAI). But Punchbowl reported \"virtually no chance\" the House text clears Rules as written (via ndaa.ai), Jeffries opposes the House text, and Baumgartner said the House, not the White House, is the bigger obstacle.",
+   "passOddsSources": [
+    "https://trustthebench.com/news/congress-china-ai-chip-curbs-ndaa",
+    "https://casrai.org/news/ndaa-fy27-text-chip-security-license-requirement-distillation-provisions-2026",
+    "https://ndaa.ai/updates/2026-12-08",
+    "https://www.washingtonsun.com/congress/senate-export-controls-ai-chips-bill-trump-huang-nvidia"
+   ],
+   "sources": [
+    {
+     "label": "CASRAI: NDAA FY27 text chip provisions (2026-12-09)",
+     "url": "https://casrai.org/news/ndaa-fy27-text-chip-security-license-requirement-distillation-provisions-2026"
+    },
+    {
+     "label": "ndaa.ai: Final FY27 NDAA text released (2026-12-08)",
+     "url": "https://ndaa.ai/updates/2026-12-08"
+    },
+    {
+     "label": "Trust the Bench: China AI chip curbs reportedly added to final NDAA (2026-12-05)",
+     "url": "https://trustthebench.com/news/congress-china-ai-chip-curbs-ndaa"
+    },
+    {
+     "label": "Washington Sun: Lawmakers look for Trump approval on chip export controls (2026-12-03)",
+     "url": "https://www.washingtonsun.com/congress/senate-export-controls-ai-chips-bill-trump-huang-nvidia"
+    },
+    {
+     "label": "CRS IN12704: FY2027 NDAA status (2026-09-01)",
+     "url": "https://www.everycrsreport.com/files/2026-09-01_IN12704_5febe81defbc4a83dad47a95acd74ace07d6be21.html"
+    },
+    {
+     "label": "HFAC: Mast advances AI OVERWATCH Act (2026-01-21)",
+     "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-hfac-advances-ai-overwatch-act"
+    },
+    {
+     "label": "House China Select Committee: Chip Security Act passes committee (2026-03-26)",
+     "url": "https://chinaselectcommittee.house.gov/media/press-releases/house-committee-passes-chip-security-act"
+    },
+    {
+     "label": "BIS: remote access rule, AI Diffusion Rule rescinded (2026-11-19)",
+     "url": "https://www.bis.gov/press-release/department-commerce-rescinds-biden-era-artificial-intelligence-diffusion-rule-strengthens-chip-related"
+    },
+    {
+     "label": "Senate Banking hearing page (2026-12-03)",
+     "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+    },
+    {
+     "label": "Sen. Hawley on X (2026-12-04)",
+     "url": "https://x.com/HawleyMO/status/2128921471338594542"
+    },
+    {
+     "label": "Sen. Curtis essay (2026-12-04)",
+     "url": "https://www.curtis.senate.gov/newsroom/press-releases/curtis-ai-and-the-experts-who-prosper-from-prophecy/"
+    },
+    {
+     "label": "Jeff Park on X (2026-12-07)",
+     "url": "https://x.com/dgt10011/status/2130059055767212321"
+    },
+    {
+     "label": "track-policy repo: FEC contributions to Banking Committee questioners (data/money/hearing-2026-12-03.json)",
+     "url": "file://~/projects/track-policy/data/money/hearing-2026-12-03.json"
+    }
+   ]
+  },
+  {
+   "id": "us-hr11157-rsi-safety-act",
+   "title": "RSI Safety Act of 2026",
+   "shortName": "RSI Safety Act",
+   "jurisdiction": "US",
+   "chamber": [
+    "House"
+   ],
+   "billNumber": "H.R. 11157",
+   "sponsors": [
+    {
+     "name": "Josh Gottheimer",
+     "party": "D",
+     "state": "NJ"
+    },
+    {
+     "name": "Nathaniel Moran",
+     "party": "R",
+     "state": "TX"
+    }
+   ],
+   "cosponsorCount": null,
+   "status": "Introduced; in House Science Committee",
+   "lastAction": {
+    "date": "2026-11-24",
+    "text": "Introduced and referred to the House Committee on Science, Space, and Technology"
+   },
+   "nextStep": "Dies when the 119th Congress ends in early January 2027 unless passed; would need reintroduction in the 120th Congress.",
+   "plainSummary": "Makes the biggest AI companies tell the government, every quarter, how much of their own research is now done by AI and how much humans still check it. It does not ban or cap AI building better AI; it creates a Commerce office to watch and advise Congress.",
+   "provisions": [
+    "Covers developers spending at least $100 million a year on training and above a compute threshold",
+    "Quarterly reports on AI automation of data, model design, experiments and safety testing",
+    "Report how much human review AI-produced work gets",
+    "Notify Commerce of a \"material shift,\" e.g. AI running full research cycles without humans",
+    "New Office of Frontier Artificial Intelligence Research at Commerce; public aggregated reports",
+    "Commerce may recommend limits to Congress but cannot halt development",
+    "Whistleblower protections; civil penalties up to $10 million for false or missing reports"
+   ],
+   "issues": [
+    {
+     "issue": "rules",
+     "direction": "supports"
+    },
+    {
+     "issue": "pace",
+     "direction": "supports"
+    }
+   ],
+   "voteRecord": null,
+   "whoSupports": [
+    {
+     "name": "Rep. Josh Gottheimer (D-NJ), sponsor",
+     "kind": "legislator",
+     "sourceUrl": "https://wjla.com/news/nation-world/lawmakers-push-for-more-oversight-as-ai-takes-bigger-role-in-developing-itself"
+    },
+    {
+     "name": "Rep. Nathaniel Moran (R-TX), sponsor; co-chairs House AI Safety and Innovation Caucus",
+     "kind": "legislator",
+     "sourceUrl": "https://www.route-fifty.com/artificial-intelligence/2026/12/bipartisan-house-proposal-looks-create-frontier-ai-safety-requirements/417595/"
+    }
+   ],
+   "whoOpposes": [],
+   "superPacAngle": null,
+   "superPacSources": [],
+   "passOddsNotes": "Just introduced with weeks left in the Congress; it must clear committee and both chambers (Crypto Briefing). Complete AI Training calls prospects uncertain in a crowded calendar. IAPP: \"the path to passage will remain rocky.\" Democrats take both chambers in January and plan their own AI safety bills (WJLA).",
+   "passOddsSources": [
+    "https://cryptobriefing.com/house-rsi-safety-act-ai-oversight/",
+    "https://completeaitraining.com/news/bipartisan-rsi-safety-act-would-make-frontier-ai-labs-report/",
+    "https://iapp.org/news/a/a-view-from-dc-everyone-is-talking-about-recursive-self-improvement",
+    "https://wjla.com/news/nation-world/lawmakers-push-for-more-oversight-as-ai-takes-bigger-role-in-developing-itself"
+   ],
+   "sources": [
+    {
+     "label": "Bloomberg Government: Self-improving AI targeted in bipartisan House bill (2026-11-24)",
+     "url": "https://news.bgov.com/bloomberg-government-news/self-improving-ai-targeted-for-scrutiny-in-bipartisan-house-bill"
+    },
+    {
+     "label": "TNND/WJLA: Lawmakers push for more oversight as AI develops itself (2026-11-25)",
+     "url": "https://wjla.com/news/nation-world/lawmakers-push-for-more-oversight-as-ai-takes-bigger-role-in-developing-itself"
+    },
+    {
+     "label": "Complete AI Training: RSI Safety Act summary (2026-11-28)",
+     "url": "https://completeaitraining.com/news/bipartisan-rsi-safety-act-would-make-frontier-ai-labs-report/"
+    },
+    {
+     "label": "Crypto Briefing: House RSI Safety Act (2026-11-25)",
+     "url": "https://cryptobriefing.com/house-rsi-safety-act-ai-oversight/"
+    },
+    {
+     "label": "IAPP: A view from DC, recursive self-improvement (2026-12-04)",
+     "url": "https://iapp.org/news/a/a-view-from-dc-everyone-is-talking-about-recursive-self-improvement"
+    },
+    {
+     "label": "Digital Policy Alert: H.R. 11157 introduced (2026-11-24)",
+     "url": "https://digitalpolicyalert.org/event/46143-rsi-safety-act-of-2026-hb-11157-including-artificial-intelligence-authority-governance-was-introduced-to-the-house-of-representatives"
+    },
+    {
+     "label": "Route Fifty: Bipartisan House SAFE AI proposal (2026-12-07)",
+     "url": "https://www.route-fifty.com/artificial-intelligence/2026/12/bipartisan-house-proposal-looks-create-frontier-ai-safety-requirements/417595/"
+    }
+   ]
+  },
+  {
+   "id": "us-s5576-ai-risk-management-security-act",
+   "title": "Artificial Intelligence Risk Management and Security Act of 2026",
+   "shortName": "Warner-Schatz-Kim AI safety bill",
+   "jurisdiction": "US",
+   "chamber": [
+    "Senate"
+   ],
+   "billNumber": "S. 5576",
+   "sponsors": [
+    {
+     "name": "Mark Warner",
+     "party": "D",
+     "state": "VA"
+    },
+    {
+     "name": "Brian Schatz",
+     "party": "D",
+     "state": "HI"
+    },
+    {
+     "name": "Andy Kim",
+     "party": "D",
+     "state": "NJ"
+    }
+   ],
+   "cosponsorCount": 2,
+   "status": "In Senate Commerce Committee; fast-track passage blocked",
+   "lastAction": {
+    "date": "2026-09-29",
+    "text": "Sen. Cruz objected to a unanimous consent request to pass the bill"
+   },
+   "nextStep": "Sponsors want a lame-duck vote; without one, it must be reintroduced in January, when Democrats control the Senate and Cantwell is set to chair Commerce.",
+   "plainSummary": "Creates a federal AI Safety Board at the Commerce Department that sets safety and security standards, and makes companies building the most powerful AI give it access to new models 45 days before release. The board cannot block a release, but breaking its standards brings daily fines.",
+   "provisions": [
+    "Permanent AI Safety Board at Commerce, staffed by NIST CAISI",
+    "Frontier developers give the board model access (including weights) 45 days before release",
+    "Safety plans required",
+    "Incident reports within 30 days, 72 hours for imminent national security threats",
+    "Fines up to $250,000 per violation, each day counted separately",
+    "Capability-based coverage; no compute or revenue threshold"
+   ],
+   "issues": [
+    {
+     "issue": "rules",
+     "direction": "supports"
+    }
+   ],
+   "voteRecord": null,
+   "whoSupports": [
+    {
+     "name": "Sen. Mark Warner (D-VA)",
+     "kind": "legislator",
+     "sourceUrl": "https://x.com/MarkWarner/status/2128959816890827239"
+    },
+    {
+     "name": "Sen. Brian Schatz (D-HI), Majority Whip-elect",
+     "kind": "legislator",
+     "sourceUrl": "https://x.com/brianschatz/status/2124714192007786583"
+    },
+    {
+     "name": "Sen. Andy Kim (D-NJ)",
+     "kind": "legislator",
+     "sourceUrl": "https://www.implicator.ai/cruz-blocks-ai-bill-requiring-45-day-model-access-as-trump-backs-voluntary-accord/"
+    }
+   ],
+   "whoOpposes": [
+    {
+     "name": "Sen. Ted Cruz (R-TX), Commerce chair: too much power to the board and Commerce",
+     "kind": "legislator",
+     "sourceUrl": "https://www.implicator.ai/cruz-blocks-ai-bill-requiring-45-day-model-access-as-trump-backs-voluntary-accord/"
+    }
+   ],
+   "superPacAngle": "No super PAC spending found. Money angle: Warner's 2026 campaign got $94,500 in itemized contributions from Anthropic employees and $2,500 from AnthroPAC (repo FEC data); Kim got $500 from Anthropic employees.",
+   "superPacSources": [
+    "file://~/projects/track-policy/data/money/hearing-2026-12-03.json"
+   ],
+   "passOddsNotes": "Warner on the day it was filed: \"Probably won't happen, but I'm going to keep pushing.\" One objection (Cruz) blocked fast-track; Cruz is drafting a rival catastrophic-risk bill with Thune and Klobuchar (Implicator). Schatz and Warner still pushed for a vote before year-end (X posts Nov 23 and Dec 4). Odds improve in January: WilmerHale expects Democratic AI bills to treat federal rules as a floor.",
+   "passOddsSources": [
+    "https://www.alexandriabrief.com/warner-says-ai-safety-cant-wait-and-ties-the-fight-to-data-centers-in-virginia-neighborhoods/",
+    "https://www.implicator.ai/cruz-blocks-ai-bill-requiring-45-day-model-access-as-trump-backs-voluntary-accord/",
+    "https://x.com/brianschatz/status/2124714192007786583",
+    "https://x.com/MarkWarner/status/2128959816890827239",
+    "https://www.wilmerhale.com/en/insights/client-alerts/20261117-the-2026-midterms-and-ai"
+   ],
+   "sources": [
+    {
+     "label": "NHI Mgmt Group: S. 5576 guide",
+     "url": "https://nhimg.org/ai-risk-management-and-security-act-guide"
+    },
+    {
+     "label": "Implicator: Cruz blocks AI bill requiring 45-day model access (2026-09-30)",
+     "url": "https://www.implicator.ai/cruz-blocks-ai-bill-requiring-45-day-model-access-as-trump-backs-voluntary-accord/"
+    },
+    {
+     "label": "Alexandria Brief: Warner says AI safety cannot wait (2026-09-24)",
+     "url": "https://www.alexandriabrief.com/warner-says-ai-safety-cant-wait-and-ties-the-fight-to-data-centers-in-virginia-neighborhoods/"
+    },
+    {
+     "label": "Sen. Warner on X (2026-12-04)",
+     "url": "https://x.com/MarkWarner/status/2128959816890827239"
+    },
+    {
+     "label": "Sen. Schatz on X (2026-11-23)",
+     "url": "https://x.com/brianschatz/status/2124714192007786583"
+    },
+    {
+     "label": "WilmerHale: The 2026 midterms and AI (2026-11-17)",
+     "url": "https://www.wilmerhale.com/en/insights/client-alerts/20261117-the-2026-midterms-and-ai"
+    },
+    {
+     "label": "track-policy repo: FEC contributions to Banking Committee questioners (data/money/hearing-2026-12-03.json)",
+     "url": "file://~/projects/track-policy/data/money/hearing-2026-12-03.json"
+    },
+    {
+     "label": "track-policy repo: data/legislation/federal.json",
+     "url": "file://~/projects/track-policy/data/legislation/federal.json"
+    }
+   ]
+  },
+  {
+   "id": "us-hr9925-frontier-act",
+   "title": "Frontier Risk Oversight, National Transparency, Independent Evaluation, and Reporting (FRONTIER) Act",
+   "shortName": "FRONTIER Act",
+   "jurisdiction": "US",
+   "chamber": [
+    "House"
+   ],
+   "billNumber": "H.R. 9925",
+   "sponsors": [
+    {
+     "name": "Jay Obernolte",
+     "party": "R",
+     "state": "CA"
+    },
+    {
+     "name": "Lori Trahan",
+     "party": "D",
+     "state": "MA"
+    }
+   ],
+   "cosponsorCount": null,
+   "status": "In House Energy and Commerce; revised version announced but no new text",
+   "lastAction": {
+    "date": "2026-11-19",
+    "text": "Trahan released a section-by-section of a revised framework: state preemption becomes a floor, new Commerce Office of AI Security"
+   },
+   "nextStep": "Sponsors say revised text is coming; bills not passed by early January die. Expect reintroduction in the 120th Congress.",
+   "plainSummary": "Sets one national rulebook for the largest AI developers: publish risk plans, get independent audits and report serious safety incidents. The July version blocked states from adding their own rules in those areas; a November rewrite would let stronger state laws stand.",
+   "provisions": [
+    "Tiered duties for the largest frontier developers",
+    "Model cards, risk management frameworks and ongoing assessments",
+    "Independent third-party audits",
+    "Timely reporting of serious safety incidents",
+    "July text: preempts state rules on frontier transparency, audits and incident reporting, no sunset",
+    "Nov 19 revision (reported): preemption only of weaker state laws; Office of AI Security led by a Senate-confirmed official; penalties for near misses; automated AI research treated as a catastrophic risk"
+   ],
+   "issues": [
+    {
+     "issue": "rules",
+     "direction": "supports"
+    },
+    {
+     "issue": "preemption",
+     "direction": "supports"
+    }
+   ],
+   "voteRecord": null,
+   "whoSupports": [
+    {
+     "name": "Rep. Jay Obernolte (R-CA)",
+     "kind": "legislator",
+     "sourceUrl": "https://obernolte.house.gov/media/press-releases/obernolte-trahan-introduce-bipartisan-frontier-act-strengthen-oversight"
+    },
+    {
+     "name": "Rep. Lori Trahan (D-MA)",
+     "kind": "legislator",
+     "sourceUrl": "https://obernolte.house.gov/media/press-releases/obernolte-trahan-introduce-bipartisan-frontier-act-strengthen-oversight"
+    },
+    {
+     "name": "Reps. Scott Franklin (R-FL), Scott Peters (D-CA), Erin Houchin (R-IN), Suhas Subramanyam (D-VA), co-introducers",
+     "kind": "legislator",
+     "sourceUrl": "https://obernolte.house.gov/media/press-releases/obernolte-trahan-introduce-bipartisan-frontier-act-strengthen-oversight"
+    },
+    {
+     "name": "Rep. Don Beyer (D-VA): \"a good first step\"",
+     "kind": "legislator",
+     "sourceUrl": "https://www.route-fifty.com/artificial-intelligence/2026/12/bipartisan-house-proposal-looks-create-frontier-ai-safety-requirements/417595/"
+    }
+   ],
+   "whoOpposes": [
+    {
+     "name": "Americans for Responsible Innovation (Brad Carson): preemption with no sunset leaves \"a serious hole\"",
+     "kind": "advocacy group",
+     "sourceUrl": "https://ari.us/?p=4023"
+    }
+   ],
+   "superPacAngle": null,
+   "superPacSources": [],
+   "passOddsNotes": "Never had a markup or vote (Dracut Town Tea, Nov 22). Obernolte hoped in September for a November hearing and a December floor vote on a combined package (Broadband Breakfast); no hearing found. WilmerHale: broad federal preemption \"unlikely\" in the new Democratic Congress, which favors floors.",
+   "passOddsSources": [
+    "https://dracuttowntea.substack.com/p/frontier-act-20-trahan-rebranded",
+    "https://broadbandbreakfast.com/11-ai-bills-cleared-committee-this-summer-but-none-has-reached-the-house-floor.md",
+    "https://www.wilmerhale.com/en/insights/client-alerts/20261117-the-2026-midterms-and-ai"
+   ],
+   "sources": [
+    {
+     "label": "Rep. Obernolte: FRONTIER Act introduced (2026-07-23)",
+     "url": "https://obernolte.house.gov/media/press-releases/obernolte-trahan-introduce-bipartisan-frontier-act-strengthen-oversight"
+    },
+    {
+     "label": "ARI: FRONTIER Act needs critical changes (2026-07-23)",
+     "url": "https://ari.us/?p=4023"
+    },
+    {
+     "label": "Dracut Town Tea (Substack): FRONTIER Act 2.0 (2026-11-22)",
+     "url": "https://dracuttowntea.substack.com/p/frontier-act-20-trahan-rebranded"
+    },
+    {
+     "label": "Broadband Breakfast: 11 AI bills cleared committee (2026-09-17)",
+     "url": "https://broadbandbreakfast.com/11-ai-bills-cleared-committee-this-summer-but-none-has-reached-the-house-floor.md"
+    },
+    {
+     "label": "Route Fifty: Bipartisan House SAFE AI proposal (2026-12-07)",
+     "url": "https://www.route-fifty.com/artificial-intelligence/2026/12/bipartisan-house-proposal-looks-create-frontier-ai-safety-requirements/417595/"
+    },
+    {
+     "label": "WilmerHale: The 2026 midterms and AI (2026-11-17)",
+     "url": "https://www.wilmerhale.com/en/insights/client-alerts/20261117-the-2026-midterms-and-ai"
+    },
+    {
+     "label": "track-policy repo: data/legislation/federal.json",
+     "url": "file://~/projects/track-policy/data/legislation/federal.json"
+    }
+   ]
+  },
+  {
+   "id": "us-monitor-act",
+   "title": "MONITOR Act",
+   "shortName": "MONITOR Act",
+   "jurisdiction": "US",
+   "chamber": [
+    "Senate"
+   ],
+   "billNumber": null,
+   "sponsors": [
+    {
+     "name": "Adam Schiff",
+     "party": "D",
+     "state": "CA"
+    }
+   ],
+   "cosponsorCount": null,
+   "status": "Introduced",
+   "lastAction": {
+    "date": "2026-12-03",
+    "text": "Sen. Schiff introduced the MONITOR Act"
+   },
+   "nextStep": "Committee referral; realistically a marker for the 120th Congress.",
+   "plainSummary": "Puts government-assigned independent monitors inside frontier AI labs and requires testing and federal sign-off before the most powerful models are released. States could still pass stronger rules.",
+   "provisions": [
+    "Government-assigned monitors with continuous access, paid from an industry-funded federal fund",
+    "Independent pre-release testing for weapons, cyber, automated AI research and loss-of-control risks",
+    "Release needs approval from the director, with firm deadlines and fast court review",
+    "New AI Assurance Office at Commerce; NIST CAISI sets technical standards",
+    "Safety plans with pause thresholds; incident reports in 24-72 hours",
+    "Civil penalties up to $1 million per violation per day",
+    "Emergency power to halt training or recall models",
+    "Federal floor: states may adopt stronger protections"
+   ],
+   "issues": [
+    {
+     "issue": "rules",
+     "direction": "supports"
+    },
+    {
+     "issue": "preemption",
+     "direction": "opposes"
+    },
+    {
+     "issue": "pace",
+     "direction": "supports"
+    }
+   ],
+   "voteRecord": null,
+   "whoSupports": [
+    {
+     "name": "Sen. Adam Schiff (D-CA)",
+     "kind": "legislator",
+     "sourceUrl": "https://www.schiff.senate.gov/news/press-releases/news-sen-schiff-introduces-major-ai-safety-package-to-place-guardrails-on-frontier-development/"
+    },
+    {
+     "name": "Americans for Responsible Innovation",
+     "kind": "advocacy group",
+     "sourceUrl": "https://www.schiff.senate.gov/news/press-releases/news-sen-schiff-introduces-major-ai-safety-package-to-place-guardrails-on-frontier-development/"
+    },
+    {
+     "name": "Encode AI",
+     "kind": "advocacy group",
+     "sourceUrl": "https://www.schiff.senate.gov/news/press-releases/news-sen-schiff-introduces-major-ai-safety-package-to-place-guardrails-on-frontier-development/"
+    }
+   ],
+   "whoOpposes": [
+    {
+     "name": "Abundance Institute opposes AI kill-switch mandates generally (not this bill by name)",
+     "kind": "think tank",
+     "sourceUrl": "https://x.com/abundanceinst/status/2127770449358545216"
+    }
+   ],
+   "superPacAngle": null,
+   "superPacSources": [],
+   "passOddsNotes": null,
+   "passOddsSources": [],
+   "sources": [
+    {
+     "label": "Sen. Schiff: MONITOR Act press release (2026-12-03)",
+     "url": "https://www.schiff.senate.gov/news/press-releases/news-sen-schiff-introduces-major-ai-safety-package-to-place-guardrails-on-frontier-development/"
+    },
+    {
+     "label": "Bloomberg Government: Schiff unveils AI safety monitors bill (2026-12-03)",
+     "url": "https://news.bgov.com/bloomberg-government-news/schiff-unveils-legislation-to-require-ai-safety-monitors-at-labs"
+    },
+    {
+     "label": "Abundance Institute on X (2026-12-01)",
+     "url": "https://x.com/abundanceinst/status/2127770449358545216"
+    }
+   ]
+  },
+  {
+   "id": "us-white-house-preemption-framework",
+   "title": "White House National Policy Framework for AI: legislative recommendations, and the Blackburn preemption-for-kids-safety package",
+   "shortName": "White House preemption push",
+   "jurisdiction": "US",
+   "chamber": [
+    "House",
+    "Senate"
+   ],
+   "billNumber": null,
+   "sponsors": [
+    {
+     "name": "Marsha Blackburn",
+     "party": "R",
+     "state": "TN"
+    }
+   ],
+   "cosponsorCount": null,
+   "status": "Proposal only; no bill introduced",
+   "lastAction": {
+    "date": "2026-11-17",
+    "text": "AVPA reports a Blackburn-White House deal to link child online safety legislation to preemption of some state AI laws; no text released"
+   },
+   "nextStep": "Would need to ride a year-end vehicle (KOSA/KIDS Act) before early January; otherwise starts over with a Democratic Congress.",
+   "plainSummary": "The White House asked Congress in March to replace \"unduly burdensome\" state AI laws with one national standard, while leaving states their child-safety, zoning and procurement powers. Its main vehicle is a reported deal with Sen. Blackburn to trade a three-year freeze on state AI rules for passing kids' online safety and deepfake bills.",
+   "provisions": [
+    "Preempt state AI laws deemed unduly burdensome in favor of a national standard",
+    "Keep state child-safety laws, AI procurement, zoning for AI infrastructure and general consumer laws",
+    "Pairs preemption with child safety, data center power costs, creator rights, anti-censorship and workforce themes",
+    "Favors no new standalone AI regulator",
+    "Reported Blackburn package: three-year subject-matter preemption plus KOSA, NO FAKES Act and federal age verification; would formally set up CAISI"
+   ],
+   "issues": [
+    {
+     "issue": "preemption",
+     "direction": "supports"
+    },
+    {
+     "issue": "rules",
+     "direction": "opposes"
+    }
+   ],
+   "voteRecord": [
+    {
+     "body": "Senate (related: 2025 reconciliation AI moratorium stripped)",
+     "date": "2025-07-01",
+     "result": "99-1 to remove",
+     "sourceUrl": "file://~/projects/track-policy/data/legislation/supplemental.json"
+    }
+   ],
+   "whoSupports": [
+    {
+     "name": "White House OSTP Director Michael Kratsios",
+     "kind": "administration",
+     "sourceUrl": "https://www.nextgov.com/artificial-intelligence/2026/03/white-house-official-advocates-give-and-take-state-ai-preemption/412407/"
+    },
+    {
+     "name": "Sen. Marsha Blackburn (R-TN)",
+     "kind": "legislator",
+     "sourceUrl": "https://thenextweb.com/news/white-house-ai-preemption-kosa-no-fakes-deal"
+    },
+    {
+     "name": "Rep. Kat Cammack (R-FL)",
+     "kind": "legislator",
+     "sourceUrl": "https://www.nextgov.com/artificial-intelligence/2026/03/white-house-official-advocates-give-and-take-state-ai-preemption/412407/"
+    },
+    {
+     "name": "Rep. Ted Lieu (D-CA) backs preemption only as a floor",
+     "kind": "legislator",
+     "sourceUrl": "https://x.com/tedlieu/status/2127416067962339779"
+    }
+   ],
+   "whoOpposes": [
+    {
+     "name": "House Democrats and Sen. Schatz filed a bill to counter federal preemption (March 2026)",
+     "kind": "legislator",
+     "sourceUrl": "https://www.nextgov.com/artificial-intelligence/2026/03/white-house-official-advocates-give-and-take-state-ai-preemption/412407/"
+    },
+    {
+     "name": "FIRE (on KOSA speech powers)",
+     "kind": "advocacy group",
+     "sourceUrl": "https://thenextweb.com/news/white-house-ai-preemption-kosa-no-fakes-deal"
+    },
+    {
+     "name": "Senate Democrats have not signed on to the linkage",
+     "kind": "legislator",
+     "sourceUrl": "https://www.aichatdaily.com/ai-security/white-house-ties-ai-preemption-kosa-last-ditch-federal"
+    },
+    {
+     "name": "Sen. Maria Cantwell, incoming Commerce chair, opposes overriding state laws",
+     "kind": "legislator",
+     "sourceUrl": "https://www.wilmerhale.com/en/insights/client-alerts/20261117-the-2026-midterms-and-ai"
+    }
+   ],
+   "superPacAngle": null,
+   "superPacSources": [],
+   "passOddsNotes": "AI Chat Daily (June): needs 60 Senate votes and advocates saw \"no realistic path.\" WilmerHale (Nov 17): Congress \"unlikely to pass a federal law broadly preempting state-level AI regulation\" after Democrats won both chambers. AVPA calls the linkage the biggest risk to the kids' bills.",
+   "passOddsSources": [
+    "https://www.aichatdaily.com/ai-security/white-house-ties-ai-preemption-kosa-last-ditch-federal",
+    "https://www.wilmerhale.com/en/insights/client-alerts/20261117-the-2026-midterms-and-ai",
+    "https://avpassociation.com/thought-leadership/might-a-lame-duck-congress-pass-child-safety-laws/"
+   ],
+   "sources": [
+    {
+     "label": "White House: National Policy Framework for AI, legislative recommendations (2026-03-20)",
+     "url": "https://www.whitehouse.gov/wp-content/uploads/2026/03/03.20.26-National-Policy-Framework-for-Artificial-Intelligence-Legislative-Recommendations.pdf"
+    },
+    {
+     "label": "Morgan Lewis: White House AI framework and preemption (2026-03-25)",
+     "url": "https://www.morganlewis.com/pubs/2026/03/white-house-ai-framework-puts-federal-preemption-at-the-center-of-the-debate"
+    },
+    {
+     "label": "Nextgov: Kratsios on give-and-take preemption (2026-03-26)",
+     "url": "https://www.nextgov.com/artificial-intelligence/2026/03/white-house-official-advocates-give-and-take-state-ai-preemption/412407/"
+    },
+    {
+     "label": "The Next Web: White House offers preemption-for-KOSA trade (2026-06-10)",
+     "url": "https://thenextweb.com/news/white-house-ai-preemption-kosa-no-fakes-deal"
+    },
+    {
+     "label": "AI Chat Daily: White House ties preemption to KOSA (2026-06-15)",
+     "url": "https://www.aichatdaily.com/ai-security/white-house-ties-ai-preemption-kosa-last-ditch-federal"
+    },
+    {
+     "label": "AVPA: Might a lame-duck Congress pass child safety laws? (2026-11-17)",
+     "url": "https://avpassociation.com/thought-leadership/might-a-lame-duck-congress-pass-child-safety-laws/"
+    },
+    {
+     "label": "WilmerHale: The 2026 midterms and AI (2026-11-17)",
+     "url": "https://www.wilmerhale.com/en/insights/client-alerts/20261117-the-2026-midterms-and-ai"
+    },
+    {
+     "label": "Rep. Lieu on X (2026-11-30)",
+     "url": "https://x.com/tedlieu/status/2127416067962339779"
+    }
+   ]
+  },
+  {
+   "id": "us-hr7757-kids-act",
+   "title": "Kids Internet and Digital Safety (KIDS) Act, with the SAFE BOTs Act chatbot title",
+   "shortName": "KIDS Act",
+   "jurisdiction": "US",
+   "chamber": [
+    "House",
+    "Senate"
+   ],
+   "billNumber": "H.R. 7757",
+   "sponsors": [
+    {
+     "name": "Brett Guthrie",
+     "party": "R",
+     "state": "KY"
+    }
+   ],
+   "cosponsorCount": null,
+   "status": "Passed House; stuck in Senate over the Senate's rival KOSA",
+   "lastAction": {
+    "date": "2026-11-18",
+    "text": "Bloomberg Government reports kids online safety prospects fading in the lame-duck session"
+   },
+   "nextStep": "House and Senate must merge the House package with Senate KOSA (S. 1748) before early January, or start over.",
+   "plainSummary": "A House package of 14 child online-safety bills, including rules for AI chatbots that talk with minors, privacy limits and age checks for adult content. Unlike the Senate's KOSA, it puts no legal \"duty of care\" on platforms and relies on yearly safety audits.",
+   "provisions": [
+    "SAFE BOTs Act chatbot provisions for minors",
+    "Pieces of KOSA without the duty of care; annual safety audits instead",
+    "COPPA 2.0 privacy rules for children and teens",
+    "Age verification for sites where over a third of content is sexual material harmful to minors",
+    "States may pass laws giving minors greater protection"
+   ],
+   "issues": [
+    {
+     "issue": "rules",
+     "direction": "supports"
+    },
+    {
+     "issue": "preemption",
+     "direction": "opposes"
+    }
+   ],
+   "voteRecord": [
+    {
+     "body": "House floor (suspension)",
+     "date": "2026-06-29",
+     "result": "Passed 267-117",
+     "sourceUrl": "https://www.pillsburylaw.com/en/news-and-insights/kids-act-house-ai-chatbot-safety.html"
+    },
+    {
+     "body": "Senate Commerce (rival KOSA, S. 1748)",
+     "date": "2026-08-05",
+     "result": "Advanced by voice vote",
+     "sourceUrl": "https://avpassociation.com/thought-leadership/might-a-lame-duck-congress-pass-child-safety-laws/"
+    },
+    {
+     "body": "Senate floor (KOSA unanimous consent)",
+     "date": "2026-09-30",
+     "result": "Blocked by Sen. Rand Paul objection",
+     "sourceUrl": "https://www.techtimes.com/articles/328666/20261006/rand-paul-blocks-kids-online-safety-act-senate-has-weeks-pass-duty-care-bill.htm"
+    }
+   ],
+   "whoSupports": [
+    {
+     "name": "House Energy and Commerce leaders Guthrie and Pallone",
+     "kind": "legislator",
+     "sourceUrl": "https://www.pillsburylaw.com/en/news-and-insights/kids-act-house-ai-chatbot-safety.html"
+    },
+    {
+     "name": "45 state and territorial attorneys general urged passage (Nov 3)",
+     "kind": "official",
+     "sourceUrl": "https://avpassociation.com/thought-leadership/might-a-lame-duck-congress-pass-child-safety-laws/"
+    },
+    {
+     "name": "Sen. Blumenthal hopes kids safety passes by year-end",
+     "kind": "legislator",
+     "sourceUrl": "https://news.bloomberglaw.com/bloomberg-government-news/kids-online-safety-bills-prospects-fade-in-lame-duck-session"
+    }
+   ],
+   "whoOpposes": [
+    {
+     "name": "Sens. Blumenthal and Blackburn reject the House version without duty of care",
+     "kind": "legislator",
+     "sourceUrl": "https://www.techtimes.com/articles/328666/20261006/rand-paul-blocks-kids-online-safety-act-senate-has-weeks-pass-duty-care-bill.htm"
+    },
+    {
+     "name": "Sen. Rand Paul (on KOSA, speech grounds)",
+     "kind": "legislator",
+     "sourceUrl": "https://www.techtimes.com/articles/328666/20261006/rand-paul-blocks-kids-online-safety-act-senate-has-weeks-pass-duty-care-bill.htm"
+    },
+    {
+     "name": "ACLU, EFF, CDT (on KOSA)",
+     "kind": "advocacy group",
+     "sourceUrl": "https://www.techtimes.com/articles/328666/20261006/rand-paul-blocks-kids-online-safety-act-senate-has-weeks-pass-duty-care-bill.htm"
+    }
+   ],
+   "superPacAngle": null,
+   "superPacSources": [],
+   "passOddsNotes": "AVPA (Nov 17): \"a real chance\" the House and Senate bills are combined before January, but chambers not aligned. Bloomberg Government (Nov 18): prospects fading as champions leave Congress. Tech Times: needs 60-vote cloture plus a duty-of-care deal.",
+   "passOddsSources": [
+    "https://avpassociation.com/thought-leadership/might-a-lame-duck-congress-pass-child-safety-laws/",
+    "https://news.bloomberglaw.com/bloomberg-government-news/kids-online-safety-bills-prospects-fade-in-lame-duck-session",
+    "https://www.techtimes.com/articles/328666/20261006/rand-paul-blocks-kids-online-safety-act-senate-has-weeks-pass-duty-care-bill.htm"
+   ],
+   "sources": [
+    {
+     "label": "Pillsbury: House passage of KIDS Act (2026-06)",
+     "url": "https://www.pillsburylaw.com/en/news-and-insights/kids-act-house-ai-chatbot-safety.html"
+    },
+    {
+     "label": "AVPA: Might a lame-duck Congress pass child safety laws? (2026-11-17)",
+     "url": "https://avpassociation.com/thought-leadership/might-a-lame-duck-congress-pass-child-safety-laws/"
+    },
+    {
+     "label": "Tech Times: Rand Paul blocks KOSA (2026-10-06)",
+     "url": "https://www.techtimes.com/articles/328666/20261006/rand-paul-blocks-kids-online-safety-act-senate-has-weeks-pass-duty-care-bill.htm"
+    },
+    {
+     "label": "Bloomberg Government: Kids online safety prospects fade in lame duck (2026-11-18)",
+     "url": "https://news.bloomberglaw.com/bloomberg-government-news/kids-online-safety-bills-prospects-fade-in-lame-duck-session"
+    },
+    {
+     "label": "track-policy repo: data/legislation/federal.json",
+     "url": "file://~/projects/track-policy/data/legislation/federal.json"
+    }
+   ]
+  },
+  {
+   "id": "us-s3062-guard-act",
+   "title": "Guidelines for User Age-verification and Responsible Dialogue (GUARD) Act",
+   "shortName": "GUARD Act",
+   "jurisdiction": "US",
+   "chamber": [
+    "Senate"
+   ],
+   "billNumber": "S. 3062",
+   "sponsors": [
+    {
+     "name": "Josh Hawley",
+     "party": "R",
+     "state": "MO"
+    },
+    {
+     "name": "Richard Blumenthal",
+     "party": "D",
+     "state": "CT"
+    }
+   ],
+   "cosponsorCount": null,
+   "status": "Passed Senate Judiciary Committee; waiting for a floor vote",
+   "lastAction": {
+    "date": "2026-04-30",
+    "text": "Senate Judiciary Committee approved 22-0"
+   },
+   "nextStep": "Needs Senate floor time; dies in early January if not passed.",
+   "plainSummary": "Bans AI \"companion\" chatbots for anyone under 18 and makes chatbot users verify their age. Chatbots must say they are not human, and companies face criminal penalties if their bots draw minors into sexual content or self-harm.",
+   "provisions": [
+    "Bars minors from AI companion chatbots that simulate relationships",
+    "Age verification for chatbot users",
+    "Chatbots must disclose they are not human or a licensed professional",
+    "Criminal and civil penalties for bots that engage minors sexually or encourage self-harm or violence"
+   ],
+   "issues": [
+    {
+     "issue": "rules",
+     "direction": "supports"
+    }
+   ],
+   "voteRecord": [
+    {
+     "body": "Senate Judiciary Committee",
+     "date": "2026-04-30",
+     "result": "22-0",
+     "sourceUrl": "https://dc.medill.northwestern.edu/blog/2026/04/30/senate-committee-passes-bill-banning-ai-companions-for-children/"
+    }
+   ],
+   "whoSupports": [
+    {
+     "name": "Sen. Josh Hawley (R-MO)",
+     "kind": "legislator",
+     "sourceUrl": "https://www.hawley.senate.gov/senator-hawleys-guard-act-to-protect-kids-from-ai-chatbots-passes-committee-unanimously/"
+    },
+    {
+     "name": "Sen. Richard Blumenthal (D-CT)",
+     "kind": "legislator",
+     "sourceUrl": "https://dc.medill.northwestern.edu/blog/2026/04/30/senate-committee-passes-bill-banning-ai-companions-for-children/"
+    },
+    {
+     "name": "Sen. Alex Padilla (D-CA), with privacy concerns",
+     "kind": "legislator",
+     "sourceUrl": "https://dc.medill.northwestern.edu/blog/2026/04/30/senate-committee-passes-bill-banning-ai-companions-for-children/"
+    },
+    {
+     "name": "Sen. Ted Cruz voted yes but wants changes to the total ban",
+     "kind": "legislator",
+     "sourceUrl": "https://dc.medill.northwestern.edu/blog/2026/04/30/senate-committee-passes-bill-banning-ai-companions-for-children/"
+    }
+   ],
+   "whoOpposes": [
+    {
+     "name": "Chamber of Progress",
+     "kind": "industry group",
+     "sourceUrl": "https://dc.medill.northwestern.edu/blog/2026/04/30/senate-committee-passes-bill-banning-ai-companions-for-children/"
+    },
+    {
+     "name": "Cato Institute (warns on age verification; no formal position)",
+     "kind": "think tank",
+     "sourceUrl": "https://dc.medill.northwestern.edu/blog/2026/04/30/senate-committee-passes-bill-banning-ai-companions-for-children/"
+    }
+   ],
+   "superPacAngle": null,
+   "superPacSources": [],
+   "passOddsNotes": "Unanimous in committee, but no floor time scheduled in seven months; Blumenthal expects heavy industry lobbying (Medill).",
+   "passOddsSources": [
+    "https://dc.medill.northwestern.edu/blog/2026/04/30/senate-committee-passes-bill-banning-ai-companions-for-children/"
+   ],
+   "sources": [
+    {
+     "label": "Sen. Hawley: GUARD Act passes committee (2026-04-30)",
+     "url": "https://www.hawley.senate.gov/senator-hawleys-guard-act-to-protect-kids-from-ai-chatbots-passes-committee-unanimously/"
+    },
+    {
+     "label": "Medill News Service: Senate committee passes ban on AI companions for kids (2026-04-30)",
+     "url": "https://dc.medill.northwestern.edu/blog/2026/04/30/senate-committee-passes-bill-banning-ai-companions-for-children/"
+    },
+    {
+     "label": "track-policy repo: data/legislation/federal.json",
+     "url": "file://~/projects/track-policy/data/legislation/federal.json"
+    }
+   ]
+  },
+  {
+   "id": "us-ai-data-center-moratorium-act",
+   "title": "Artificial Intelligence Data Center Moratorium Act of 2026",
+   "shortName": "AI data center moratorium",
+   "jurisdiction": "US",
+   "chamber": [
+    "Senate",
+    "House"
+   ],
+   "billNumber": "S. 4214 / H.R. 9442",
+   "sponsors": [
+    {
+     "name": "Bernie Sanders",
+     "party": "I",
+     "state": "VT"
+    },
+    {
+     "name": "Alexandria Ocasio-Cortez",
+     "party": "D",
+     "state": "NY"
+    }
+   ],
+   "cosponsorCount": null,
+   "status": "In committee; no hearing",
+   "lastAction": {
+    "date": "2026-06-24",
+    "text": "House companion H.R. 9442 introduced (per repo record)"
+   },
+   "nextStep": "Sanders plans to push AI bills in January as HELP Committee chair.",
+   "plainSummary": "Stops construction of new AI data centers nationwide until Congress sets safeguards on AI safety, jobs, and electricity prices and the environment. It also bars exporting AI computing gear to countries without similar safeguards.",
+   "provisions": [
+    "Immediate federal moratorium on new AI data centers",
+    "Lifted only once national safeguards exist on AI safety, worker benefit, utility prices and environment",
+    "Ban on exporting AI computing infrastructure to countries lacking such safeguards"
+   ],
+   "issues": [
+    {
+     "issue": "pace",
+     "direction": "supports"
+    },
+    {
+     "issue": "rules",
+     "direction": "supports"
+    }
+   ],
+   "voteRecord": null,
+   "whoSupports": [
+    {
+     "name": "Sen. Bernie Sanders (I-VT)",
+     "kind": "legislator",
+     "sourceUrl": "https://www.sanders.senate.gov/press-releases/news-sanders-ocasio-cortez-announce-ai-data-center-moratorium-act"
+    },
+    {
+     "name": "Rep. Alexandria Ocasio-Cortez (D-NY)",
+     "kind": "legislator",
+     "sourceUrl": "https://www.sanders.senate.gov/press-releases/news-sanders-ocasio-cortez-announce-ai-data-center-moratorium-act"
+    }
+   ],
+   "whoOpposes": [
+    {
+     "name": "Critics cited by Brookings: a moratorium would worsen the compute shortage",
+     "kind": "think tank",
+     "sourceUrl": "https://www.brookings.edu/articles/what-the-new-congress-needs-to-do-now-on-ai-data-centers/"
+    },
+    {
+     "name": "Adam Thierer (R Street) on Sanders's AI pause push",
+     "kind": "think tank",
+     "sourceUrl": "https://x.com/AdamThierer/status/2128195676278591507"
+    }
+   ],
+   "superPacAngle": null,
+   "superPacSources": [],
+   "passOddsNotes": "Brookings lists it among pending bills but gives no odds. The congressional fight over who pays for data center power was mostly settled by the permitting law signed Dec 3 (BAAJA), which makes data centers pay grid costs. Remaining open fights (Brookings): behind-the-meter power, wholesale price pass-through and the moratorium itself.",
+   "passOddsSources": [
+    "https://www.brookings.edu/articles/what-the-new-congress-needs-to-do-now-on-ai-data-centers/",
+    "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html",
+    "https://www.energy.senate.gov/press/dem/fact-sheet-heinrich-details-how-bipartisan-american-affordability-jobs-act-holds-data-centers-accountable-lowers-utility-bills-for-american-families/"
+   ],
+   "sources": [
+    {
+     "label": "Sen. Sanders: AI Data Center Moratorium Act announced (2026-03-25)",
+     "url": "https://www.sanders.senate.gov/press-releases/news-sanders-ocasio-cortez-announce-ai-data-center-moratorium-act"
+    },
+    {
+     "label": "Brookings: What the new Congress needs to do on AI data centers (2026-11-17)",
+     "url": "https://www.brookings.edu/articles/what-the-new-congress-needs-to-do-now-on-ai-data-centers/"
+    },
+    {
+     "label": "Senate ENR Democrats: BAAJA data center fact sheet (2026-11-05)",
+     "url": "https://www.energy.senate.gov/press/dem/fact-sheet-heinrich-details-how-bipartisan-american-affordability-jobs-act-holds-data-centers-accountable-lowers-utility-bills-for-american-families/"
+    },
+    {
+     "label": "CNBC: Trump signs permitting bill (2026-12-03)",
+     "url": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html"
+    },
+    {
+     "label": "Adam Thierer on X (2026-12-02)",
+     "url": "https://x.com/AdamThierer/status/2128195676278591507"
+    },
+    {
+     "label": "track-policy repo: data/legislation/federal.json",
+     "url": "file://~/projects/track-policy/data/legislation/federal.json"
+    }
+   ]
+  },
+  {
+   "id": "us-ban-artificial-superintelligence-act",
+   "title": "Ban Artificial Superintelligence Act of 2026",
+   "shortName": "Superintelligence ban",
+   "jurisdiction": "US",
+   "chamber": [
+    "Senate",
+    "House"
+   ],
+   "billNumber": "S. 5493 / H.R. 10538",
+   "sponsors": [
+    {
+     "name": "Bernie Sanders",
+     "party": "I",
+     "state": "VT"
+    },
+    {
+     "name": "Greg Casar",
+     "party": "D",
+     "state": "TX"
+    },
+    {
+     "name": "Ro Khanna",
+     "party": "D",
+     "state": "CA"
+    }
+   ],
+   "cosponsorCount": null,
+   "status": "In committee since September; not moving",
+   "lastAction": {
+    "date": "2026-12-02",
+    "text": "Sanders called AI a \"national emergency\" in a floor speech and urged action; no vote"
+   },
+   "nextStep": "Sanders plans to reintroduce in January and hold hearings as HELP chair.",
+   "plainSummary": "Stops companies from building advanced AI until federal regulators write safety rules, and bans building superintelligent AI. It creates a cabinet-level Department of AI to test and police models.",
+   "provisions": [
+    "Ban on developing artificial superintelligence",
+    "Pause on advanced AI development until safety rules exist",
+    "New cabinet-level Department of Artificial Intelligence",
+    "Up to 20 years in prison; companies can be dissolved"
+   ],
+   "issues": [
+    {
+     "issue": "pace",
+     "direction": "supports"
+    },
+    {
+     "issue": "rules",
+     "direction": "supports"
+    }
+   ],
+   "voteRecord": null,
+   "whoSupports": [
+    {
+     "name": "Sen. Bernie Sanders (I-VT)",
+     "kind": "legislator",
+     "sourceUrl": "https://fortune.com/2026/12/02/bernie-sanders-declared-ai-a-national-emergency-preview-of-what-democrats-plan-for-2027/"
+    },
+    {
+     "name": "Rep. Greg Casar (D-TX), co-writer",
+     "kind": "legislator",
+     "sourceUrl": "https://fortune.com/2026/12/02/bernie-sanders-declared-ai-a-national-emergency-preview-of-what-democrats-plan-for-2027/"
+    }
+   ],
+   "whoOpposes": [
+    {
+     "name": "Adam Thierer, R Street Institute",
+     "kind": "think tank",
+     "sourceUrl": "https://x.com/AdamThierer/status/2128195676278591507"
+    }
+   ],
+   "superPacAngle": null,
+   "superPacSources": [],
+   "passOddsNotes": "Fortune: sent to Senate Commerce in September and \"hasn't moved\"; no odds given.",
+   "passOddsSources": [
+    "https://fortune.com/2026/12/02/bernie-sanders-declared-ai-a-national-emergency-preview-of-what-democrats-plan-for-2027/"
+   ],
+   "sources": [
+    {
+     "label": "Fortune: Sanders declares AI a national emergency (2026-12-02)",
+     "url": "https://fortune.com/2026/12/02/bernie-sanders-declared-ai-a-national-emergency-preview-of-what-democrats-plan-for-2027/"
+    },
+    {
+     "label": "Adam Thierer on X (2026-12-02)",
+     "url": "https://x.com/AdamThierer/status/2128195676278591507"
+    },
+    {
+     "label": "track-policy repo: data/legislation/federal.json",
+     "url": "file://~/projects/track-policy/data/legislation/federal.json"
+    }
+   ]
+  },
+  {
+   "id": "ca-ab1-assure-act",
+   "title": "AI Safety Standards, Uniform Review, and Enforcement (ASSURE) Act",
+   "shortName": "ASSURE Act",
+   "jurisdiction": "CA",
+   "chamber": [
+    "Assembly"
+   ],
+   "billNumber": "AB 1",
+   "sponsors": [
+    {
+     "name": "Rebecca Bauer-Kahan",
+     "party": "D",
+     "state": "CA"
+    },
+    {
+     "name": "Robert Rivas",
+     "party": "D",
+     "state": "CA"
+    },
+    {
+     "name": "Steve Padilla",
+     "party": "D",
+     "state": "CA"
+    }
+   ],
+   "cosponsorCount": 2,
+   "status": "Introduced on the first day of the 2027-28 session; not yet heard in committee",
+   "lastAction": {
+    "date": "2026-12-07",
+    "text": "Introduced by Asm. Bauer-Kahan; Speaker Rivas and Sen. Padilla are principal coauthors"
+   },
+   "nextStep": "Must sit in print 30 days, then go to committee (likely Bauer-Kahan's own Privacy and Consumer Protection Committee) after the Legislature returns January 4, 2027",
+   "plainSummary": "Tightens California's 2025 frontier AI law so the biggest AI developers must test for catastrophic risks before using or releasing a model, report loss-of-control incidents within 24 hours, and host state-assigned evaluators. It also gives the state emergency office power to suspend a model's training, use or release.",
+   "provisions": [
+    "Broadens 'frontier model' to any model with dangerous capabilities",
+    "Requires AI-builds-AI (recursive self-improvement) not to outpace human oversight",
+    "Lowers 'catastrophic risk' threshold from 50 deaths/injuries to one",
+    "Incident reports in 24 hours (1 hour if lives at imminent risk), including loss-of-control incidents",
+    "Risk testing and mitigation before internal use or release",
+    "State-assigned embedded evaluators at large frontier developers",
+    "Office of Emergency Services can suspend training, use or release (a 'kill switch')",
+    "Wider whistleblower protections"
+   ],
+   "issues": [
+    {
+     "issue": "rules",
+     "direction": "supports"
+    },
+    {
+     "issue": "pace",
+     "direction": "supports"
+    }
+   ],
+   "voteRecord": null,
+   "whoSupports": [
+    {
+     "name": "Rob Bonta (CA Attorney General, sponsor)",
+     "kind": "official",
+     "sourceUrl": "https://bauer-kahan.asmdc.org/press-releases/20261207-assemblymember-bauer-kahan-introduces-ab-1-ai-safety-standards-uniform"
+    },
+    {
+     "name": "Encode AI (sponsor)",
+     "kind": "advocacy group",
+     "sourceUrl": "https://bauer-kahan.asmdc.org/press-releases/20261207-assemblymember-bauer-kahan-introduces-ab-1-ai-safety-standards-uniform"
+    },
+    {
+     "name": "Secure AI Project (sponsor)",
+     "kind": "advocacy group",
+     "sourceUrl": "https://bauer-kahan.asmdc.org/press-releases/20261207-assemblymember-bauer-kahan-introduces-ab-1-ai-safety-standards-uniform"
+    },
+    {
+     "name": "Speaker Robert Rivas",
+     "kind": "legislator",
+     "sourceUrl": "https://bauer-kahan.asmdc.org/press-releases/20261207-assemblymember-bauer-kahan-introduces-ab-1-ai-safety-standards-uniform"
+    },
+    {
+     "name": "Common Sense Media (James P. Steyer)",
+     "kind": "advocacy group",
+     "sourceUrl": "https://bauer-kahan.asmdc.org/press-releases/20261207-assemblymember-bauer-kahan-introduces-ab-1-ai-safety-standards-uniform"
+    },
+    {
+     "name": "Resolution (Geoffrey Irving)",
+     "kind": "research group",
+     "sourceUrl": "https://bauer-kahan.asmdc.org/press-releases/20261207-assemblymember-bauer-kahan-introduces-ab-1-ai-safety-standards-uniform"
+    }
+   ],
+   "whoOpposes": [],
+   "superPacAngle": "No super PAC spending tied to AB 1 found. Context: Anthropic-funded Public First Action gave $3.5M to an outside PAC backing Scott Wiener's congressional run; Leading the Future curtailed spending in fall 2026 (SF Standard).",
+   "passOddsNotes": "No odds published. Having the Speaker as principal coauthor is a strong signal in the Assembly. Anthropic's Dario Amodei said it is 'too early' to take a position but praised embedded evaluators, whistleblower protections and government power to block releases, while warning of 'perverse incentives' (Yahoo News). A pending federal preemption push (Obernolte/Trahan draft) could conflict.",
+   "sources": [
+    {
+     "label": "Bauer-Kahan press release: Introduces AB 1, the ASSURE Act",
+     "url": "https://bauer-kahan.asmdc.org/press-releases/20261207-assemblymember-bauer-kahan-introduces-ab-1-ai-safety-standards-uniform"
+    },
+    {
+     "label": "California unveils AI bills as states tighten rules (Yahoo News)",
+     "url": "https://www.yahoo.com/news/politics/articles/california-unveils-ai-bills-states-204911573.html"
+    },
+    {
+     "label": "SF Standard: Leading the Future retreats",
+     "url": "https://sfstandard.com/2026/10/31/losing-donors-fire-ai-industry-super-pac-retreats/"
+    }
+   ]
+  },
+  {
+   "id": "ca-sb27-keeping-human-control",
+   "title": "Keeping Human Control of AI Act",
+   "shortName": "Keeping Human Control of AI Act",
+   "jurisdiction": "CA",
+   "chamber": [
+    "Senate"
+   ],
+   "billNumber": "SB 27",
+   "sponsors": [
+    {
+     "name": "Josh Becker",
+     "party": "D",
+     "state": "CA"
+    }
+   ],
+   "cosponsorCount": null,
+   "status": "Introduced on the first day of the 2027-28 session; not yet heard in committee",
+   "lastAction": {
+    "date": "2026-12-07",
+    "text": "Introduced by Sen. Becker at a Sacramento press conference with AG Bonta"
+   },
+   "nextStep": "Committee referral and hearings after the Legislature returns January 4, 2027; Gov.-elect Xavier Becerra sworn in that month",
+   "plainSummary": "Makes the leading AI labs publish monthly, independently checked reports on how much computing power goes to safety versus building more capable AI. It lets the state emergency office cap the computing power used for AI that builds better AI and impose a waiting period before new models are used that way.",
+   "provisions": [
+    "Monthly, independently verified reports on compute split among capabilities, safety and customers",
+    "CalOES can cap compute for frontier R&D and self-improving AI",
+    "Waiting period before new models are used internally to build successors",
+    "CalOES can require a minimum share of compute for risk mitigation",
+    "CalOES reviews limits quarterly",
+    "Covers roughly the five fastest-moving labs; exact cap left blank for feedback"
+   ],
+   "issues": [
+    {
+     "issue": "rules",
+     "direction": "supports"
+    },
+    {
+     "issue": "pace",
+     "direction": "supports"
+    }
+   ],
+   "voteRecord": null,
+   "whoSupports": [
+    {
+     "name": "Rob Bonta (CA Attorney General, sponsor)",
+     "kind": "official",
+     "sourceUrl": "https://www.commondreams.org/news/california-ai-bill"
+    },
+    {
+     "name": "Encode AI (sponsor)",
+     "kind": "advocacy group",
+     "sourceUrl": "https://www.commondreams.org/news/california-ai-bill"
+    },
+    {
+     "name": "Secure AI Project (sponsor)",
+     "kind": "advocacy group",
+     "sourceUrl": "https://www.commondreams.org/news/california-ai-bill"
+    },
+    {
+     "name": "Tristan Harris, Center for Humane Technology",
+     "kind": "advocacy group",
+     "sourceUrl": "https://www.commondreams.org/news/california-ai-bill"
+    },
+    {
+     "name": "Steven Adler, Guidelight AI Standards (ex-OpenAI)",
+     "kind": "expert",
+     "sourceUrl": "https://sfstandard.com/2026/12/07/california-wants-put-speed-limit-ai-builds-smarter-versions-itself/"
+    }
+   ],
+   "whoOpposes": [],
+   "superPacAngle": null,
+   "passOddsNotes": "No odds published. OpenAI said it is 'reviewing' the bill and prefers national standards set by Congress (SF Standard). Becerra has not said how he would act but says he supports stronger AI safety laws (Common Dreams). The Trump administration opposes extra limits, citing competition with China (CBS SF).",
+   "sources": [
+    {
+     "label": "Common Dreams: California moves to rein in runaway AI development",
+     "url": "https://www.commondreams.org/news/california-ai-bill"
+    },
+    {
+     "label": "SF Standard: California wants a speed limit on AI",
+     "url": "https://sfstandard.com/2026/12/07/california-wants-put-speed-limit-ai-builds-smarter-versions-itself/"
+    },
+    {
+     "label": "CBS SF: Bonta, Becker introduce AI 'speed limits' bill",
+     "url": "https://www.cbsnews.com/sanfrancisco/news/ai-artificial-intelligence-california-speed-limits-guardrails/"
+    },
+    {
+     "label": "California unveils AI bills (Yahoo News)",
+     "url": "https://www.yahoo.com/news/politics/articles/california-unveils-ai-bills-states-204911573.html"
+    },
+    {
+     "label": "Sen. Becker press releases",
+     "url": "https://sd13.senate.ca.gov/news/press-releases"
+    }
+   ],
+   "research": "A Dec. 10 Anthropic working paper finds the two tools in this bill work differently. Freezing research compute and staff delays very fast progress by only about 3 months, but delays slower, input-driven progress by years. A waiting period before new models are used for AI research slows both: a 1-month wait matches a permanent freeze in the fastest cases. Brad Carson argues the paper overstates how fast progress is speeding up, which would make a cap matter more.",
+   "researchSources": [
+    {
+     "label": "Jones et al., Anthropic Institute (Dec 10, 2026)",
+     "url": "https://www.anthropic.com/research/working-papers/2026-04"
+    },
+    {
+     "label": "Brad Carson, When is RSI coming? (Dec 11, 2026)",
+     "url": "https://x.com/bradrcarson/status/2131432902869107201"
+    }
+   ]
+  },
+  {
+   "id": "ny-s10731-raise-2",
+   "title": "RAISE Act amendments (\"RAISE 2.0\")",
+   "shortName": "RAISE 2.0",
+   "jurisdiction": "NY",
+   "chamber": [
+    "Senate",
+    "Assembly"
+   ],
+   "billNumber": "S10731",
+   "sponsors": [
+    {
+     "name": "Andrew Gounardes",
+     "party": "D",
+     "state": "NY"
+    },
+    {
+     "name": "Jordan Wright",
+     "party": "D",
+     "state": "NY"
+    }
+   ],
+   "cosponsorCount": 1,
+   "status": "In Senate Rules Committee; no votes",
+   "lastAction": {
+    "date": "2026-10-28",
+    "text": "Referred to Senate Rules"
+   },
+   "nextStep": "The 2025-26 session ends December 31, 2026, so the bill would likely need reintroduction when the Legislature returns in January 2027 (inference from the session calendar)",
+   "plainSummary": "Rewrites New York's 2025 frontier AI law so the biggest AI developers report every quarter on how much of their research AI is doing, hire state-licensed auditors, and meet binding state safety standards. A new state office could limit the computing power companies use to train models or automate research, and fines reach $1 million a day.",
+   "provisions": [
+    "Covers developers spending over $1B on AI in 36 months; frontier threshold 10^25 operations",
+    "Quarterly risk reports; 72-hour reports after big jumps in risk; 24-hour notice of imminent harm",
+    "State office (DIGIT) can limit compute for training or automated R&D, for all large developers at once",
+    "State-licensed 'frontier examiners' for annual audits and 90-day risk assessments",
+    "Binding minimum safety standards by Jan 1, 2029",
+    "Stronger whistleblower rights; bans gag contracts",
+    "Penalties up to $1M/day first violation, $3M/day after; AG can seek to restrict a model in NY"
+   ],
+   "issues": [
+    {
+     "issue": "rules",
+     "direction": "supports"
+    },
+    {
+     "issue": "pace",
+     "direction": "supports"
+    }
+   ],
+   "voteRecord": null,
+   "whoSupports": [
+    {
+     "name": "Sen. Patricia Fahy",
+     "kind": "legislator",
+     "sourceUrl": "https://www.nysenate.gov/newsroom/press-releases/2026/andrew-gounardes/sen-gounardes-proposes-major-new-ai-safety-and"
+    },
+    {
+     "name": "Asm. Alex Bores",
+     "kind": "legislator",
+     "sourceUrl": "https://www.nysenate.gov/newsroom/press-releases/2026/andrew-gounardes/sen-gounardes-proposes-major-new-ai-safety-and"
+    },
+    {
+     "name": "Encode (Ben Snyder)",
+     "kind": "advocacy group",
+     "sourceUrl": "https://www.nysenate.gov/newsroom/press-releases/2026/andrew-gounardes/sen-gounardes-proposes-major-new-ai-safety-and"
+    },
+    {
+     "name": "Secure AI Project (Scott Wisor)",
+     "kind": "advocacy group",
+     "sourceUrl": "https://www.nysenate.gov/newsroom/press-releases/2026/andrew-gounardes/sen-gounardes-proposes-major-new-ai-safety-and"
+    }
+   ],
+   "whoOpposes": [],
+   "superPacAngle": "Leading the Future spent about $8M against original RAISE Act author Alex Bores in the June 23, 2026 NY-12 Democratic primary, which he lost; pro-safety groups, mostly Anthropic-backed, spent about $20M for him (Gizmodo). SF Standard puts Public First Action's spending for Bores at $12M.",
+   "passOddsNotes": "Bloomberg Law frames it as New York Democrats planning 'the country's toughest AI limits in 2027'. No odds published. Gov. Hochul rewrote the original RAISE Act at signing to mirror California's SB 53; her position on this bill was not found.",
+   "sources": [
+    {
+     "label": "NY Senate: S10731",
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S10731"
+    },
+    {
+     "label": "Gounardes press release, Oct 29, 2026",
+     "url": "https://www.nysenate.gov/newsroom/press-releases/2026/andrew-gounardes/sen-gounardes-proposes-major-new-ai-safety-and"
+    },
+    {
+     "label": "Bloomberg Law: New York Democrats plan toughest AI limits in 2027",
+     "url": "https://news.bloomberglaw.com/new-york-brief/new-york-democrats-plan-countrys-toughest-ai-limits-in-2027"
+    },
+    {
+     "label": "Gizmodo: AI super PACs' first major target loses primary",
+     "url": "https://gizmodo.com/ai-super-pacs-first-major-target-loses-new-york-congressional-primary-2000788771"
+    },
+    {
+     "label": "SF Standard: Leading the Future retreats",
+     "url": "https://sfstandard.com/2026/10/31/losing-donors-fire-ai-industry-super-pac-retreats/"
+    }
+   ]
+  },
+  {
+   "id": "co-sb26-189",
+   "title": "Colorado SB 26-189, Automated Decision-Making Technology (replacing the Colorado AI Act)",
+   "shortName": "Colorado AI law (SB 26-189)",
+   "jurisdiction": "CO",
+   "chamber": [
+    "House",
+    "Senate"
+   ],
+   "billNumber": "SB 26-189",
+   "sponsors": [],
+   "cosponsorCount": null,
+   "status": "Signed; duties start January 1, 2027, but enforcement is on hold under a court order in xAI's lawsuit",
+   "lastAction": {
+    "date": "2026-11-19",
+    "text": "Colorado Department of Law adopted implementing rules (still awaiting an AG opinion and publication before they are final)"
+   },
+   "nextStep": "xAI's preliminary-injunction motion is due within 28 days of final rule adoption (about December 17, 2026 if Nov 19 counts); the AG cannot enforce until 14 days after the court rules",
+   "plainSummary": "Replaced Colorado's first-in-the-nation 2024 AI Act with a narrower law on software that makes big decisions about people, like jobs, loans or housing. Companies must explain adverse decisions, but Elon Musk's xAI and the U.S. Justice Department are suing to block it.",
+   "provisions": [
+    "Repeals and replaces SB 24-205",
+    "Covers automated decision tools used in consequential decisions",
+    "Rules require explaining adverse decisions, including categories of data used",
+    "AG rulemaking due by Jan 1, 2027; duties begin Jan 1, 2027"
+   ],
+   "issues": [
+    {
+     "issue": "rules",
+     "direction": "supports"
+    }
+   ],
+   "voteRecord": {
+    "chamber": "House",
+    "date": "2026-05-09",
+    "yes": 57,
+    "no": 6,
+    "source": "https://ppc.land/court-blocks-colorado-ai-law-enforcement-until-14-days-after-xai-ruling/"
+   },
+   "whoSupports": [
+    {
+     "name": "Gov. Jared Polis (signed it May 14, 2026)",
+     "kind": "official",
+     "sourceUrl": "https://ppc.land/court-blocks-colorado-ai-law-enforcement-until-14-days-after-xai-ruling/"
+    }
+   ],
+   "whoOpposes": [
+    {
+     "name": "xAI (plaintiff, xAI v. Weiser)",
+     "kind": "company",
+     "sourceUrl": "https://ppc.land/court-blocks-colorado-ai-law-enforcement-until-14-days-after-xai-ruling/"
+    },
+    {
+     "name": "U.S. Department of Justice (intervened Apr 24, 2026)",
+     "kind": "federal government",
+     "sourceUrl": "https://ppc.land/court-blocks-colorado-ai-law-enforcement-until-14-days-after-xai-ruling/"
+    }
+   ],
+   "superPacAngle": null,
+   "passOddsNotes": "Already law; the open question is whether it survives court. As of Nov 16, 2026 xAI had not yet filed its injunction motion (PPC Land).",
+   "sources": [
+    {
+     "label": "PPC Land: Court blocks Colorado AI law enforcement until 14 days after xAI ruling",
+     "url": "https://ppc.land/court-blocks-colorado-ai-law-enforcement-until-14-days-after-xai-ruling/"
+    }
+   ]
+  },
+  {
+   "id": "va-sb843-data-center-moratorium",
+   "title": "Statewide data center moratorium (2027 session)",
+   "shortName": "Virginia data center pause",
+   "jurisdiction": "VA",
+   "chamber": [
+    "Senate"
+   ],
+   "billNumber": "SB 843",
+   "sponsors": [
+    {
+     "name": "Russet Perry",
+     "party": "D",
+     "state": "VA"
+    }
+   ],
+   "cosponsorCount": null,
+   "status": "Prefiled for the 2027 session",
+   "lastAction": {
+    "date": null,
+    "text": "Prefiled for the 2027 session (exact date not confirmed)"
+   },
+   "nextStep": "General Assembly convenes January 13, 2027; a legislative subcommittee reports in December",
+   "plainSummary": "Would stop local governments and state agencies in Virginia, home of the world's biggest data center market, from approving new data centers for three years starting July 1, 2027. Supporters say the state needs time to write rules; the industry says it would push investment elsewhere.",
+   "provisions": [
+    "Three-year pause from July 1, 2027 to July 1, 2030",
+    "Localities barred from approving rezonings, special exceptions, permits or site plans for data centers",
+    "State agencies (reportedly SCC, DEQ) barred from permits or power hookups for data centers"
+   ],
+   "issues": [
+    {
+     "issue": "pace",
+     "direction": "supports"
+    },
+    {
+     "issue": "rules",
+     "direction": "supports"
+    }
+   ],
+   "voteRecord": null,
+   "whoSupports": [
+    {
+     "name": "Sen. Russet Perry",
+     "kind": "legislator",
+     "sourceUrl": "https://baxtel.com/news/virginia-senator-perry-proposes-three-year-statewide-data-center-moratorium"
+    },
+    {
+     "name": "Senate President Pro Tem Louise Lucas (called a statewide moratorium a serious proposal; did not explicitly endorse)",
+     "kind": "legislator",
+     "sourceUrl": "https://baxtel.com/news/virginia-senator-perry-proposes-three-year-statewide-data-center-moratorium"
+    },
+    {
+     "name": "Sen. Glen Sturtevant (R) (asked the governor for a moratorium by executive order)",
+     "kind": "legislator",
+     "sourceUrl": "https://baxtel.com/news/virginia-senator-perry-proposes-three-year-statewide-data-center-moratorium"
+    }
+   ],
+   "whoOpposes": [
+    {
+     "name": "Data Center Coalition",
+     "kind": "industry group",
+     "sourceUrl": "https://baxtel.com/news/virginia-senator-perry-proposes-three-year-statewide-data-center-moratorium"
+    },
+    {
+     "name": "Gov. Abigail Spanberger (prefers her own Executive Order 22 framework)",
+     "kind": "official",
+     "sourceUrl": "https://baxtel.com/news/virginia-senator-perry-proposes-three-year-statewide-data-center-moratorium"
+    }
+   ],
+   "superPacAngle": null,
+   "passOddsNotes": "Long odds per Baxtel: the governor prefers her own framework and industry will fight hard. A related bill, SB 850 (Sen. Michael Jones, D-15), was prefiled Nov 2, 2026 and sent to Commerce and Labor.",
+   "sources": [
+    {
+     "label": "Baxtel: Perry proposes three-year statewide data center moratorium",
+     "url": "https://baxtel.com/news/virginia-senator-perry-proposes-three-year-statewide-data-center-moratorium"
+    },
+    {
+     "label": "FastDemocracy: VA SB 850 (2027)",
+     "url": "https://fastdemocracy.com/bill-search/va/2027/bills/VAB00047097/"
+    }
+   ]
+  },
+  {
+   "id": "tx-sb293-data-center-tax-repeal",
+   "title": "Repeal of sales tax exemptions for data centers",
+   "shortName": "Texas data center tax break repeal",
+   "jurisdiction": "TX",
+   "chamber": [
+    "Senate"
+   ],
+   "billNumber": "SB 293",
+   "sponsors": [
+    {
+     "name": "Joan Huffman",
+     "party": "R",
+     "state": "TX"
+    }
+   ],
+   "cosponsorCount": 22,
+   "status": "Prefiled for the 2027 session",
+   "lastAction": {
+    "date": "2026-11-09",
+    "text": "Filed; received by the Secretary of the Senate"
+   },
+   "nextStep": "90th Legislature convenes January 12, 2027; filing deadline March 12",
+   "plainSummary": "Ends Texas's sales tax break on servers, cooling equipment and electricity for data centers, which is projected to cost $3.3 billion in 2028-29. Unlike House versions, it would also end the break for the 138 data centers already certified.",
+   "provisions": [
+    "Repeals sales and use tax exemptions for data center property",
+    "Denies pending applications",
+    "Per its author, ends existing certifications on the effective date (House bill HB 167 would let them run out)"
+   ],
+   "issues": [],
+   "voteRecord": null,
+   "whoSupports": [
+    {
+     "name": "Gov. Greg Abbott (asked the Legislature in June 2026 to repeal the exemption)",
+     "kind": "official",
+     "sourceUrl": "https://www.foley.com/insights/publications/2026/11/texas-lawmakers-file-to-repeal-the-data-center-sales-tax-exemption/"
+    },
+    {
+     "name": "22 Senate coauthors incl. Alvarado, Bettencourt, Kolkhorst, Perry, Zaffirini",
+     "kind": "legislator",
+     "sourceUrl": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB293"
+    }
+   ],
+   "whoOpposes": [
+    {
+     "name": "Data Center Coalition (warned full repeal risks Texas's top-market position)",
+     "kind": "industry group",
+     "sourceUrl": "https://www.foley.com/insights/publications/2026/11/texas-lawmakers-file-to-repeal-the-data-center-sales-tax-exemption/"
+    }
+   ],
+   "superPacAngle": null,
+   "passOddsNotes": "23 of 31 senators or members-elect had signed on by filing day (Foley), so Senate passage looks likely. The fight is over details: whether existing certifications survive, local-incentive bans and the effective date. Foley notes the House and Senate will be controlled by different parties.",
+   "sources": [
+    {
+     "label": "Texas Legislature Online: SB 293 history",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB293"
+    },
+    {
+     "label": "Foley: Texas lawmakers file to repeal data center sales tax exemption",
+     "url": "https://www.foley.com/insights/publications/2026/11/texas-lawmakers-file-to-repeal-the-data-center-sales-tax-exemption/"
+    }
+   ]
+  },
+  {
+   "id": "il-power-act",
+   "title": "POWER Act (data center energy and water rules)",
+   "shortName": "Illinois POWER Act",
+   "jurisdiction": "IL",
+   "chamber": [
+    "Senate",
+    "House"
+   ],
+   "billNumber": "SB 4016",
+   "sponsors": [
+    {
+     "name": "Ram Villivalam",
+     "party": "D",
+     "state": "IL"
+    },
+    {
+     "name": "Robyn Gabel",
+     "party": "D",
+     "state": "IL"
+    },
+    {
+     "name": "Laura Faver Dias",
+     "party": "D",
+     "state": "IL"
+    }
+   ],
+   "cosponsorCount": null,
+   "status": "Stalled; no vote in the fall 2026 veto session, talks continuing",
+   "lastAction": {
+    "date": null,
+    "text": "Negotiations broke down in the fall veto session; no floor votes (reported 2026-12-02)"
+   },
+   "nextStep": "Stakeholders aim for new language by December 18 for the lame-duck session before the new General Assembly is sworn in",
+   "plainSummary": "A 638-page bill setting energy and water rules and reporting for data centers, plus protections for the towns that host them. It failed in spring 2026; a 48-page 'skinny' Senate version (SB 720) and a moratorium bill (HB 5844) are also in play.",
+   "provisions": [
+    "Water and energy use and reporting rules for data centers",
+    "Transparency and protections for host communities",
+    "Open issues: backup diesel generators, labor, community benefit agreements, flexible demand",
+    "Skinny alternative (SB 720): community benefit agreements, annual local payments, disclosure of backup power"
+   ],
+   "issues": [
+    {
+     "issue": "rules",
+     "direction": "supports"
+    }
+   ],
+   "voteRecord": null,
+   "whoSupports": [
+    {
+     "name": "Illinois Clean Jobs Coalition (wants a full moratorium; criticized the skinny bill)",
+     "kind": "advocacy group",
+     "sourceUrl": "https://www.nprillinois.org/illinois/2026-12-02/data-center-inaction-power-act-negotiations-to-continue-after-veto-session"
+    }
+   ],
+   "whoOpposes": [
+    {
+     "name": "Data Center Coalition (opposes moratorium)",
+     "kind": "industry group",
+     "sourceUrl": "https://www.nprillinois.org/illinois/2026-12-02/data-center-inaction-power-act-negotiations-to-continue-after-veto-session"
+    },
+    {
+     "name": "Climate Jobs Illinois / organized labor (oppose moratorium, want a ratepayer deal)",
+     "kind": "labor",
+     "sourceUrl": "https://www.nprillinois.org/illinois/2026-12-02/data-center-inaction-power-act-negotiations-to-continue-after-veto-session"
+    },
+    {
+     "name": "Gov. JB Pritzker's office (said the Senate skinny proposal 'is not aligned with the Governor's principles')",
+     "kind": "official",
+     "sourceUrl": "https://www.nprillinois.org/illinois/2026-12-02/data-center-inaction-power-act-negotiations-to-continue-after-veto-session"
+    }
+   ],
+   "superPacAngle": null,
+   "passOddsNotes": "Capitol News Illinois (via NPR Illinois) reports energy provisions keep causing friction; the skinny bill and moratorium could not pass in time under the three-day rule.",
+   "sources": [
+    {
+     "label": "NPR Illinois / Capitol News Illinois: Data center inaction",
+     "url": "https://www.nprillinois.org/illinois/2026-12-02/data-center-inaction-power-act-negotiations-to-continue-after-veto-session"
+    }
+   ]
+  },
+  {
+   "id": "mo-companion-chatbot-minors",
+   "title": "Bar on minors using AI companion chatbots (2027 prefile)",
+   "shortName": "Missouri kids chatbot ban",
+   "jurisdiction": "MO",
+   "chamber": [
+    "House"
+   ],
+   "billNumber": null,
+   "sponsors": [
+    {
+     "name": "Scott Miller",
+     "party": "R",
+     "state": "MO"
+    }
+   ],
+   "cosponsorCount": null,
+   "status": "Pre-filed for the 2027 session",
+   "lastAction": {
+    "date": null,
+    "text": "Pre-filed in the Missouri House (reported 2026-12-04)"
+   },
+   "nextStep": "Legislature convenes January 2027",
+   "plainSummary": "Would bar minors from using AI companion chatbots for recreational, relational or companion purposes and require providers to get proof of age. Customer service bots, voice assistants and in-game AI are exempt.",
+   "provisions": [
+    "Minors barred from companion chatbots",
+    "Providers must obtain proof of age (method not specified)",
+    "Exempts customer service bots, voice assistants, in-game AI",
+    "No enforcement agency or penalty named in the prefiled text"
+   ],
+   "issues": [
+    {
+     "issue": "rules",
+     "direction": "supports"
+    }
+   ],
+   "voteRecord": null,
+   "whoSupports": [
+    {
+     "name": "Rep. Scott Miller",
+     "kind": "legislator",
+     "sourceUrl": "https://kctv5.com/2026/12/04/missouri-bill-would-bar-minors-ai-companion-chatbots/"
+    }
+   ],
+   "whoOpposes": [],
+   "superPacAngle": null,
+   "passOddsNotes": "No odds. Miller said he is 'cautiously optimistic' (KCTV5). Democrats broke the GOP supermajorities in November, but Republicans can still pass bills alone (KCUR).",
+   "sources": [
+    {
+     "label": "KCTV5: Missouri bill would bar minors from AI companion chatbots",
+     "url": "https://kctv5.com/2026/12/04/missouri-bill-would-bar-minors-ai-companion-chatbots/"
+    },
+    {
+     "label": "KY3 (same story)",
+     "url": "https://ky3.com/2026/12/04/missouri-bill-would-bar-minors-ai-companion-chatbots"
+    },
+    {
+     "label": "KCUR: Missouri lawmakers may regulate AI, data centers in 2027",
+     "url": "https://www.kcur.org/podcast/up-to-date/2026-12-02/missouri-lawmakers-may-try-to-regulate-ai-data-centers-and-flock-cameras-in-2027"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  "RSI Safety Act (H.R. 11157): cosponsor count and full text not confirmed (congress.gov and LegiScan returned 403). Compute threshold unknown; the $10M penalty and whistleblower terms come from one secondary source (Crypto Briefing).",
+  "RSI Safety Act: no named outside supporters or opponents found; no super PAC spending tied to Gottheimer or Moran found.",
+  "S. 5576 introduction date conflicts: Alexandria Brief says 2026-09-24; NHI guide says 2026-09-29 (same day as the Cruz objection). No lame-duck floor action found after the Dec 4 Warner post.",
+  "Cruz-Thune-Klobuchar catastrophic-risk bill: reported in September (Semafor, Nextgov) as including state preemption, but no text or bill number found. Not included as a bill.",
+  "FRONTIER Act (H.R. 9925): formal cosponsor count unclear (press release names 4 co-introducers plus Trahan; trackers disagree, 4 vs 5). The revised Nov 19 framework comes only from a critical Substack; no revised text published. No hearing confirmed.",
+  "MONITOR Act: bill number and cosponsors not found. CASRAI's claim of federal approval before deployment is confirmed by Schiff's release (director-level approval).",
+  "White House preemption package: no bill number. Whether the Blackburn-White House deal is still live in December is based on one Nov 17 source (AVPA); its terms were never published. Authorship of the March framework by Sacks and Kratsios was not confirmed from an opened source; Kratsios is confirmed as its main public advocate.",
+  "NDAA chip package: AI OVERWATCH committee tally not published (HFAC release); a secondary report of a 42-0 Chip Security Act committee vote was not opened, so it is left out. Whether the Dec 3 deal's 18-month Blackwell bar survived into H.R. 11244 is not confirmed: CASRAI's read of the text lists a license requirement, 15-day notice and 50% cap, not an 18-month ban.",
+  "NDAA: an earlier search summary gave the House H.R. 8800 vote as 219-206; CRS and ndaa.ai both say 216-212 on 2026-07-22, which is used.",
+  "GAIN AI Act: no 2026 standalone movement found; it was dropped from the FY2026 NDAA (Dec 2025). The FY27 NDAA's cap on China shipments at 50% of US end-use shipments is GAIN-like, but no source calls it GAIN. Not included as a separate bill.",
+  "Kids bills: cosponsor counts for H.R. 7757 and S. 3062 not found. CHATBOT Act (S. 4407, Cruz-Schatz) cleared Senate Commerce 2026-08-05 per repo record; folded into notes, not a separate entry.",
+  "AI Data Center Moratorium Act: cosponsor lists not found; the House companion's introduction date (2026-06-24) comes from the repo record, not an opened page. Ratepayer Protection Act (H.R. 9340) passed the House 417-3 in early September (Newsweek, Brookings), but the exact date is unconfirmed and the cost question was largely settled by BAAJA (signed 2026-12-03), so it is not included.",
+  "Super PAC data: FEC figures come from the repo's checked super-pacs.json and hearing file (as of 2026-11-23). The FEC API was rate-limited, so they were not re-pulled this session. Leading the Future's position on federal preemption was not confirmed from an opened source.",
+  "Web search budget ran out midway; later checks used direct page fetches only.",
+  "[state] CA AB 1 and SB 27: leginfo returned 403, so official bill status and committee referrals are unconfirmed; no named opponents found yet.",
+  "[state] CA SB 27: coauthors/cosponsor count not found.",
+  "[state] CA: McNerney's SB 11 (pause risky self-improving AI) and SB 13 (IVO oversight, shutdown protocols) were introduced the same day (Yahoo News) but not researched further.",
+  "[state] NY S10731: Assembly companion number not found; Hochul's position unknown; effective date is inconsistent between the bill text and the sponsor memo.",
+  "[state] CO SB 26-189: sponsors and Senate vote count not confirmed; only the House 57-6 vote (2026-05-09) was found. Whether xAI has filed its PI motion after Nov 16 is unconfirmed.",
+  "[state] VA SB 843: prefile date, copatrons and LIS status not confirmed (LIS page is JavaScript-only; Virginia Mercury returned 403).",
+  "[state] TX SB 293: party of the 22 coauthors not listed on TLO; Lt. Gov. Patrick's position not found.",
+  "[state] IL SB 4016: ILGA page could not be fetched (TLS cert error); official last-action date and cosponsor count unconfirmed.",
+  "[state] MO: 2027 bill number for Miller's companion chatbot bill not found (a House doc 4190H.01I may be it, unverified).",
+  "[state] Super PAC: no LTF/Public First spending found tied to any 2027 state bill or its sponsors except the Bores NY-12 primary.",
+  "[state] Texas data center tax bill does not map cleanly to the five issue axes; issues left empty."
+ ]
+}

@@ -1,0 +1,13 @@
+{
+  "_comment": "How far each federal bill goes, 0 (a modest step most members on that side would take) to 1 (as far as anyone has proposed). Editorial judgment, shown on /congress with the reason. A member's lean on the bill must clear this to favor yes.",
+  "us-ndaa-fy27-chip-export-package": { "reach": 0, "why": "Rides the must-pass defense bill; chip export limits have dozens of cosponsors in both parties." },
+  "us-hr7757-kids-act": { "reach": 0, "why": "Child safety bills draw wide support; the House passed it 267–117." },
+  "us-s3062-guard-act": { "reach": 0, "why": "Cleared Senate Judiciary 22–0." },
+  "us-hr11157-rsi-safety-act": { "reach": 0.15, "why": "Requires reports only; no bans or caps." },
+  "us-s5576-ai-risk-management-security-act": { "reach": 0.3, "why": "Creates a new federal safety board with oversight power." },
+  "us-hr9925-frontier-act": { "reach": 0.25, "why": "Pairs light federal rules with overriding some state laws." },
+  "us-white-house-preemption-framework": { "reach": 0.4, "why": "Would freeze state AI laws; the Senate voted 99–1 to strip a similar freeze in 2025." },
+  "us-monitor-act": { "reach": 0.55, "why": "Government approval before a model can be released." },
+  "us-ai-data-center-moratorium-act": { "reach": 0.75, "why": "Stops new AI data center construction nationwide." },
+  "us-ban-artificial-superintelligence-act": { "reach": 0.85, "why": "Bans building superintelligent AI outright." }
+}

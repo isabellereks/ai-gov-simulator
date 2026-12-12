@@ -1,42 +1,25 @@
 {
   "name": "ai-gov-simulator",
-  "private": true,
-  "version": "0.0.0",
+  "version": "2.0.0",
+  "description": "How the 119th and 120th Congress would vote on AI bills, member by member, from their records and statements",
+  "license": "MIT",
   "type": "module",
-  "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
-    "lint": "oxlint src/ app/ && eslint .",
-    "format": "oxfmt --write src/ app/",
-    "format:check": "oxfmt --check src/ app/"
+  "repository": { "type": "git", "url": "git+https://github.com/isabellereks/ai-gov-simulator.git" },
+  "files": ["src/", "data/", "README.md", "LICENSE"],
+  "exports": {
+    ".": "./src/index.ts",
+    "./sim": "./src/sim.ts",
+    "./data/congress.json": "./data/congress.json",
+    "./data/bills.json": "./data/bills.json",
+    "./data/reach.json": "./data/reach.json",
+    "./package.json": "./package.json"
   },
-  "dependencies": {
-    "@anthropic-ai/sdk": "^0.78.0",
-    "@mui/base": "^7.0.0-beta.4",
-    "@radix-ui/react-dialog": "^1.1.15",
-    "@radix-ui/react-slot": "^1.2.4",
-    "@radix-ui/react-tooltip": "^1.2.8",
-    "@tailwindcss/postcss": "^4.2.1",
-    "@vercel/analytics": "^1.6.1",
-    "class-variance-authority": "^0.7.1",
-    "clsx": "^2.1.1",
-    "framer-motion": "^12.35.1",
-    "next": "^16.2.1",
-    "react": "^19.2.0",
-    "react-dom": "^19.2.0",
-    "react-grab": "^0.1.26",
-    "tailwind-merge": "^3.5.0",
-    "tailwindcss": "^4.2.1",
-    "tone": "^15.1.22"
+  "scripts": {
+    "run": "tsx scripts/print.ts",
+    "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
-    "@eslint/js": "^9.39.1",
-    "@types/react": "^19.2.7",
-    "@types/react-dom": "^19.2.3",
-    "eslint": "^9.39.1",
-    "eslint-plugin-react-hooks": "^7.0.1",
-    "oxfmt": "^0.41.0",
-    "oxlint": "^1.51.0"
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
   }
 }
