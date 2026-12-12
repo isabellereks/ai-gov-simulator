@@ -22,11 +22,19 @@ It's a model, not a whip count. It can't see leadership deciding whether a bill 
 | `data/bills.json` | Federal and state AI bills: status, sponsors, summaries, provisions, supporters and opponents, with sources |
 | `data/reach.json` | How far each federal bill goes, and why |
 
+## The site
+
+- **Simulator** (`/`): pick a bill and a Congress and watch both chambers, seat by seat.
+- **Members** (`/members`): all 657 members of the current and incoming Congress with their five scores.
+- **Member pages** (`/members/[id]`): every vote, bill and statement behind each score, linked to its source.
+- **Method** (`/method`).
+
 ## Run it
 
 ```sh
 npm install
-npm run run        # each bill's chance of passing, today and from Jan. 3
+npm run dev        # the site, at localhost:3000
+npm run run        # each bill's chance of passing, today and from Jan. 3, in the terminal
 ```
 
 ```ts

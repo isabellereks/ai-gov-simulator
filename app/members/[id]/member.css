@@ -1,0 +1,18 @@
+.crumb { margin: 0 0 12px; font-size: 14px; }
+.crumb a { text-decoration: none; } .crumb a::before { content: "‹ "; }
+.issues { display: flex; flex-direction: column; gap: 16px; max-width: 820px; }
+.issue { background: var(--tint); border-radius: 20px; padding: 20px 24px; }
+.issue header { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 8px; }
+.issue h2 { font-size: 19px; font-weight: 600; letter-spacing: -0.015em; }
+.score { font-size: 14px; font-weight: 600; padding: 3px 10px; border-radius: 999px; font-variant-numeric: tabular-nums; }
+.score.pos { color: color-mix(in srgb, var(--b0) 85%, var(--ink)); background: color-mix(in srgb, var(--b0) 16%, transparent); }
+.score.neg { color: color-mix(in srgb, var(--b4) 75%, var(--ink)); background: color-mix(in srgb, var(--b4) 16%, transparent); }
+.score.zero, .score.none { color: var(--ink-2); background: var(--tint-2); }
+.issue ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+.issue li { display: flex; flex-direction: column; gap: 2px; padding: 10px 0; border-top: 1px solid var(--rule); font-size: 15px; line-height: 1.45; }
+.issue li:first-child { border-top: 0; }
+.issue li a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 0.2em; }
+.issue li a:hover { text-decoration-color: var(--ink); }
+.issue .muted { font-size: 13px; color: var(--ink-3); }
+.issue p.muted { margin: 0; font-size: 14px; }
+.note-box { margin: -12px 0 24px; max-width: 820px; padding: 14px 18px; border-radius: 14px; background: var(--tint-2); font-size: 14px; line-height: 1.5; color: var(--ink-2); }

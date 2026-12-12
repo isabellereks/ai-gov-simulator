@@ -90,3 +90,51 @@ export function simulateAll(): BillSim[] {
 }
 
 export const control = data.control as Record<Congress, { senate: Record<string, number | string>; house: Record<string, number | string | string[]> }>;
+
+// ── Member directory: one entry per person, with every seat they hold now or from Jan. 3,
+// their five issue scores and the evidence behind each. Members moving from the House to the
+// Senate appear once with both roles.
+export type Role = { chamber: Chamber; state: string; district: string | null; congresses: string[] };
+export type MemberRecord = {
+  id: string; name: string; party: string; roles: Role[]; isNew: boolean; leaving: boolean;
+  scores: Record<Issue, number | null>;
+  evidence: Record<Issue, (Evidence & { source?: string })[]>;
+};
+export const ISSUE_LABEL: Record<Issue, string> = {
+  rules: "Binding safety rules", preemption: "Federal override of state laws", china: "Chip limits on China",
+  openWeights: "Open model weights", pace: "Slowing the frontier",
+};
+export const ISSUE_SHORT: Record<Issue, string> = { rules: "Rules", preemption: "Preemption", china: "China chips", openWeights: "Open weights", pace: "Slow down" };
+
+export function members(): MemberRecord[] {
+  const byId = new Map<string, MemberRecord>();
+  for (const m of raw.filter((x) => !x.delegate && !x.placeholder)) {
+    const role: Role = { chamber: m.chamber, state: m.state, district: m.district ?? null, congresses: m.congresses };
+    const rec = byId.get(m.id);
+    if (rec) {
+      rec.roles.push(role);
+      // Prefer the record with more evidence; the newest seat's data otherwise.
+      const n = (r: Raw) => ISSUES.reduce((s, i) => s + (r.ai?.[i]?.evidence?.length ?? 0), 0);
+      if (n(m) >= ISSUES.reduce((s, i) => s + rec.evidence[i].length, 0)) {
+        rec.scores = Object.fromEntries(ISSUES.map((i) => [i, m.ai?.[i]?.score ?? null])) as MemberRecord["scores"];
+        rec.evidence = Object.fromEntries(ISSUES.map((i) => [i, m.ai?.[i]?.evidence ?? []])) as MemberRecord["evidence"];
+      }
+      continue;
+    }
+    byId.set(m.id, {
+      id: m.id, name: m.name, party: m.party, roles: [role], isNew: false, leaving: false,
+      scores: Object.fromEntries(ISSUES.map((i) => [i, m.ai?.[i]?.score ?? null])) as MemberRecord["scores"],
+      evidence: Object.fromEntries(ISSUES.map((i) => [i, m.ai?.[i]?.evidence ?? []])) as MemberRecord["evidence"],
+    });
+  }
+  const out = [...byId.values()];
+  for (const r of out) {
+    r.roles.sort((a, b) => a.congresses[0].localeCompare(b.congresses[0]));
+    r.isNew = !r.roles.some((x) => x.congresses.includes("119"));
+    r.leaving = !r.roles.some((x) => x.congresses.includes("120"));
+  }
+  return out.sort((a, b) => a.name.localeCompare(b.name));
+}
+export const roleLabel = (r: Role) => (r.chamber === "senate" ? `Senator, ${r.state}` : `Representative, ${r.state}${r.district ? `-${r.district}` : ""}`);
+export const rolePlace = (r: Role) => (r.chamber === "house" && r.district ? `${r.state}-${r.district}` : r.state);
+export const rosterAsOf = data.asOf as string;

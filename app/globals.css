@@ -1,0 +1,84 @@
+/* Tracking the Frontier. Apple-style: Inter, greys, big type, rounded tiles. */
+
+/* ============ Tokens ============ */
+/* Apple-style neutrals. Everything is a shade of grey; --g1..--g7 run light to dark
+   in light mode and flip in dark mode, so charts and tiles follow the theme. */
+:root {
+  --bg: #ffffff; --surface: #ffffff; --tint: #f5f5f7; --tint-2: #e8e8ed;
+  --ink: #1d1d1f; --ink-2: #424245; --ink-3: #6e6e73; --ink-4: #86868b; --rule: #d2d2d7;
+  --g1: #f5f5f7; --g2: #e8e8ed; --g3: #d2d2d7; --g4: #a1a1a6; --g5: #6e6e73; --g6: #424245; --g7: #1d1d1f;
+  --on-g5: #ffffff; --on-g6: #ffffff; --on-g7: #ffffff;
+  /* Apple system colors, text-safe variants on white / #f5f5f7. */
+  --blue: #0066cc; --blue-fill: #0071e3; --purple: #8944ab; --orange: #c93400; --orange-fill: #ff9500;
+  --green: #248a3d; --red: #d70015; --indigo: #3634a3; --teal: #0071a4; --pink: #d30f45;
+  --link: #0066cc;
+  --accent: var(--blue); --gov: var(--blue);
+  --s-yes: var(--green); --s-partial: var(--orange); --s-no: var(--red); --s-unknown: var(--g3);
+  --up: var(--ink); --down: var(--ink-3); --hope: var(--ink); --caution: var(--ink-3);
+  --ev-breakthrough: #1d1d1f; --ev-release: #6e6e73; --ev-deployment: #a1a1a6; --ev-policy: #424245; --ev-incident: #86868b;
+  --lab-1: #1d1d1f; --lab-2: #6e6e73; --lab-3: #a1a1a6; --lab-other: #d2d2d7;
+  --font: var(--font-inter), -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+  --max: 1120px;
+  --radius: 18px;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #000000; --surface: #1d1d1f; --tint: #1d1d1f; --tint-2: #2c2c2e;
+    --ink: #f5f5f7; --ink-2: #d2d2d7; --ink-3: #a1a1a6; --ink-4: #86868b; --rule: #424245;
+    --g1: #1d1d1f; --g2: #2c2c2e; --g3: #424245; --g4: #6e6e73; --g5: #a1a1a6; --g6: #d2d2d7; --g7: #f5f5f7;
+    --on-g5: #000000; --on-g6: #000000; --on-g7: #000000;
+  --blue: #2997ff; --blue-fill: #0a84ff; --purple: #bf5af2; --orange: #ff9f0a; --orange-fill: #ff9f0a;
+  --green: #30d158; --red: #ff453a; --indigo: #5e5ce6; --teal: #64d2ff; --pink: #ff375f;
+  --link: #2997ff;
+    --blue: #2997ff; --blue-fill: #0a84ff; --purple: #bf5af2; --orange: #ff9f0a; --orange-fill: #ff9f0a;
+    --green: #30d158; --red: #ff453a; --indigo: #5e5ce6; --teal: #64d2ff; --pink: #ff375f;
+    --link: #2997ff;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #000000; --surface: #1d1d1f; --tint: #1d1d1f; --tint-2: #2c2c2e;
+  --ink: #f5f5f7; --ink-2: #d2d2d7; --ink-3: #a1a1a6; --ink-4: #86868b; --rule: #424245;
+  --g1: #1d1d1f; --g2: #2c2c2e; --g3: #424245; --g4: #6e6e73; --g5: #a1a1a6; --g6: #d2d2d7; --g7: #f5f5f7;
+  --on-g5: #000000; --on-g6: #000000; --on-g7: #000000;
+  color-scheme: dark;
+}
+
+/* ============ Base ============ */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 110px; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.47 var(--font); letter-spacing: -0.011em; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+a { color: inherit; }
+h1, h2, h3 { font-family: var(--font); font-weight: 600; margin: 0; letter-spacing: -0.022em; text-wrap: balance; }
+p { margin: 0; }
+
+/* ============ Shell ============ */
+.page { max-width: var(--max); margin: 0 auto; padding: 56px 22px 96px; }
+.page h1 { margin: 0 0 16px; font-size: clamp(36px, 5vw, 56px); font-weight: 700; letter-spacing: -0.035em; line-height: 1.05; }
+.page .updated { margin: 0 0 32px; font-size: clamp(18px, 1.7vw, 21px); line-height: 1.5; letter-spacing: -0.015em; color: var(--ink-3); max-width: 68ch; }
+.page a { color: var(--link); text-underline-offset: 0.2em; }
+.more { text-decoration: none; } .more::after { content: " ›"; }
+.skip-link { position: absolute; left: 12px; top: -48px; z-index: 100; padding: 10px 16px; border-radius: 12px; background: var(--ink); color: var(--bg); font-size: 15px; font-weight: 600; text-decoration: none; transition: top .15s; }
+.skip-link:focus { top: 8px; }
+#main:focus { outline: none; }
+.justify { font-variant-ligatures: none; }
+.justify-line { display: block; white-space: nowrap; }
+::selection { background: color-mix(in srgb, var(--blue) 30%, transparent); }
+
+.nav { position: sticky; top: 0; z-index: 50; background: color-mix(in srgb, var(--bg) 98%, transparent); backdrop-filter: saturate(180%) blur(20px); -webkit-backdrop-filter: saturate(180%) blur(20px); border-bottom: 1px solid var(--rule); }
+.nav-in { max-width: 1120px; height: 52px; margin: 0 auto; padding: 0 22px; display: flex; align-items: center; gap: 8px; }
+.nav-home { margin-right: auto; font-size: 15px; font-weight: 700; letter-spacing: -0.02em; text-decoration: none; color: var(--ink); }
+.nav a.item { position: relative; padding: 8px 14px; font-size: 14px; font-weight: 500; color: var(--ink-2); text-decoration: none; border-radius: 999px; }
+.nav a.item:hover { color: var(--ink); background: var(--tint); }
+.nav a.item[aria-current="page"] { color: var(--ink); font-weight: 600; }
+.nav a.item[aria-current="page"]::after { content: ""; position: absolute; left: 14px; right: 14px; bottom: -9px; height: 2px; border-radius: 2px; background: var(--ink); }
+.nav a:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+@media (max-width: 520px) { .nav-in { padding: 0 12px; } .nav a.item { padding: 8px 10px; } }
+
+.foot { border-top: 1px solid var(--rule); background: var(--tint); }
+.foot-in { max-width: 1120px; margin: 0 auto; padding: 28px 22px 36px; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-size: 13px; color: var(--ink-3); }
+.foot a { color: var(--ink-2); text-decoration: none; }
+.foot a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 0.2em; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.muted { color: var(--ink-3); }
